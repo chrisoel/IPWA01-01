@@ -1,5 +1,7 @@
 # Kleiderspendenportal (IPWA01-01)
 
+> **Studienprojekt:** Dieses Projekt ist im Rahmen meines Studiums entstanden.
+
 Dieses Projekt ist eine Fallstudien-Webanwendung zur Registrierung von Kleiderspenden. Spendende können zwischen persönlicher Übergabe an der Geschäftsstelle und Abholung wählen. Bei Abholung wird die Adresse clientseitig geprüft, inklusive PLZ-Präfix-Regel für das Einzugsgebiet. Nach erfolgreicher Registrierung zeigt die Anwendung eine Bestätigungsseite mit allen erfassten Daten an.
 
 ## Inhalt des Repositories
