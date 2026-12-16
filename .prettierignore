@@ -3,3 +3,4 @@ node_modules
 docs/*.png
 docs/*.pdf
 package-lock.json
+sbom.cdx.json
