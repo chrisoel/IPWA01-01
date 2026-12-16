@@ -12,6 +12,7 @@ Dieses Projekt ist eine Fallstudien-Webanwendung zur Registrierung von Kleidersp
 - `public/`: statische öffentliche Assets
 - `Dockerfile`, `nginx.conf`: Container-Setup zur Auslieferung des Produktionsbuilds
 - `test-report.xml`, `test-report.md`: Testnachweise aus dem automatisierten Testlauf
+- `sbom.cdx.json`: Software Bill of Materials (SBOM) im Format CycloneDX 1.7
 
 ## Lokal testen
 
@@ -56,3 +57,11 @@ Container wieder stoppen:
 - JUnit-Testreport erzeugen: `npm run test:report`
 - Linting ausführen: `npm run lint`
 - Produktionsbuild erzeugen: `npm run build`
+- SBOM neu erzeugen: `npm run sbom`
+
+## SBOM
+
+Die Datei `sbom.cdx.json` listet alle Abhängigkeiten des Projekts (Laufzeit- und Entwicklungsabhängigkeiten, inklusive transitiver Pakete) gemäß [CycloneDX 1.7](https://cyclonedx.org/docs/1.7/json/). Sie wird mit `@cyclonedx/cyclonedx-npm` aus dem installierten Abhängigkeitsbaum erzeugt und sollte nach jeder Änderung an `package.json` oder `package-lock.json` aktualisiert werden:
+
+1. `npm ci`
+2. `npm run sbom`
