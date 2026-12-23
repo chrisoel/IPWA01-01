@@ -1,5 +1,9 @@
 # Kleiderspendenportal (IPWA01-01)
 
+[![CI](https://github.com/chrisoel/IPWA01-01/actions/workflows/ci.yml/badge.svg)](https://github.com/chrisoel/IPWA01-01/actions/workflows/ci.yml)
+[![Coverage](https://img.shields.io/badge/Coverage-100%25-brightgreen)](vite.config.js)
+[![Linter](https://img.shields.io/badge/Linter-ESLint%20%2B%20Prettier-blue)](eslint.config.js)
+
 > **Studienprojekt:** Dieses Projekt ist im Rahmen meines Studiums entstanden.
 
 Dieses Projekt ist eine Fallstudien-Webanwendung zur Registrierung von Kleiderspenden. Spendende können zwischen persönlicher Übergabe an der Geschäftsstelle und Abholung wählen. Bei Abholung wird die Adresse clientseitig geprüft, inklusive PLZ-Präfix-Regel für das Einzugsgebiet. Nach erfolgreicher Registrierung zeigt die Anwendung eine Bestätigungsseite mit allen erfassten Daten an.
@@ -55,9 +59,13 @@ Container wieder stoppen:
 
 - Tests ausführen: `npm test`
 - JUnit-Testreport erzeugen: `npm run test:report`
+- Tests mit Abdeckung ausführen: `npm run test:coverage`
 - Linting ausführen: `npm run lint`
+- Formatierung prüfen: `npm run format:check`
 - Produktionsbuild erzeugen: `npm run build`
 - SBOM neu erzeugen: `npm run sbom`
+
+Die Tests müssen den Code unter `src/` vollständig abdecken (Schwellenwerte in `vite.config.js`), sonst schlägt `npm run test:coverage` fehl. GitHub Actions führt Linting, Formatprüfung, Tests mit Abdeckung und Produktionsbuild bei jedem Push und Pull Request mit Node.js 22 und 24 aus.
 
 ## SBOM
 
