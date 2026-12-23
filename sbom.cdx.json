@@ -9,7 +9,7 @@
         {
           "type": "application",
           "name": "npm",
-          "version": "10.9.9"
+          "version": "11.21.3"
         },
         {
           "type": "library",
@@ -120,6 +120,66 @@
   "components": [
     {
       "type": "library",
+      "name": "remapping",
+      "group": "@ampproject",
+      "version": "2.3.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|@ampproject/remapping@2.3.0",
+      "author": "Justin Ridgewell",
+      "description": "Remap sequential sourcemaps through transformations to point at the original source code",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40ampproject/remapping@2.3.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.3.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "df4899b403e0cfe2d3218a1e8afa98a3ce777f4da305849de6e1a71a9905574337c4eb7d68def77ab920600999538df1e157ea7272f15bd2a98374792c2e1863"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/ampproject/remapping/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/ampproject/remapping.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/ampproject/remapping#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=6.0.0"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@ampproject/remapping"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "css-color",
       "group": "@asamuzakjp",
       "version": "3.2.0",
@@ -178,8 +238,8 @@
       "type": "library",
       "name": "helper-string-parser",
       "group": "@babel",
-      "version": "7.27.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.27.1",
+      "version": "7.29.20",
+      "bom-ref": "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.29.20",
       "author": "The Babel Team",
       "description": "A utility package to parse strings",
       "licenses": [
@@ -190,15 +250,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/helper-string-parser@7.27.1",
+      "purl": "pkg:npm/%40babel/helper-string-parser@7.29.20",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.27.1.tgz",
+          "url": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a8c952c4a6e946502b89d0c4c64f769d2a1bc837693e28d4ab60d6ea80e752a77488e1b19908f2aa13088a123dfb3bf82cfc997518ded9c6af58f6c26d69b778"
+              "content": "b0f450a9e28d3d93e4b43ec38469b2b55c87d00cb649200cc30e5d6f5f0495a1d262379000953ab03b5e05048d44af6527238c3d17950f9033b050c0136be17b"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -234,8 +294,8 @@
       "type": "library",
       "name": "helper-validator-identifier",
       "group": "@babel",
-      "version": "7.28.5",
-      "bom-ref": "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.28.5",
+      "version": "7.29.20",
+      "bom-ref": "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.29.20",
       "author": "The Babel Team",
       "description": "Validate identifier/keywords name",
       "licenses": [
@@ -246,15 +306,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/helper-validator-identifier@7.28.5",
+      "purl": "pkg:npm/%40babel/helper-validator-identifier@7.29.20",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.28.5.tgz",
+          "url": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a92b3889fc33289495dfdb9c363b2f73a5951ece9bed2d37b0e87639c1c5f541df54fa965802d4b0d515ce1481888b63459a0b1f1ee721aad58ea295bac519d5"
+              "content": "9359297bf9fe97ca505b7a60c6345941b9deb1f9350d2429555ee943df1511ed04b4ae0b0fbf5c160e7beb3e9ea7303fe56b0abf91a6f3ae930f6b641f6fa4bc"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -290,8 +350,8 @@
       "type": "library",
       "name": "parser",
       "group": "@babel",
-      "version": "7.29.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|@babel/parser@7.29.0",
+      "version": "7.29.21",
+      "bom-ref": "kleiderspendenportal@0.1.0|@babel/parser@7.29.21",
       "author": "The Babel Team",
       "description": "A JavaScript parser",
       "licenses": [
@@ -302,15 +362,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/parser@7.29.0",
+      "purl": "pkg:npm/%40babel/parser@7.29.21",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.0.tgz",
+          "url": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.21.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2320e0155e467835155f861d17fdc23d42ed5464975cc2e1d7154881d0a0c40a64b6a9d0574afbffc36ab6183ef182c6680b5dc88968daa21d66b6c2bf8fbbc3"
+              "content": "3c10f8b75cffcb2b619932b1a5fa8c073a082eb8bde867d688693fa01f4de83f5d45d5fef0c460bfb496b92d89286320ab33eff0e9824634277716b4cbd926ed"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -346,8 +406,8 @@
       "type": "library",
       "name": "types",
       "group": "@babel",
-      "version": "7.29.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|@babel/types@7.29.0",
+      "version": "7.29.20",
+      "bom-ref": "kleiderspendenportal@0.1.0|@babel/types@7.29.20",
       "author": "The Babel Team",
       "description": "Babel Types is a Lodash-esque utility library for AST nodes",
       "licenses": [
@@ -358,15 +418,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40babel/types@7.29.0",
+      "purl": "pkg:npm/%40babel/types@7.29.20",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz",
+          "url": "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2f07591e949c338433f17c3688a4b34be71f825673246be87d0202cbb5bbbf871aaeee046809b252e3ba046adbc90da6615d755b453c8f998185dd7875ddc1d0"
+              "content": "05affa94e7f7a303d465d3192f67b6f0cf1544227d3130bc2a78b4b087530277a286fa7e7eb3d122e54304c92d9a9c765a993be191fb39843e499abe28de7c2a"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -395,6 +455,66 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@babel/types"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "v8-coverage",
+      "group": "@bcoe",
+      "version": "1.0.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|@bcoe/v8-coverage@1.0.2",
+      "author": "Charles Samborski",
+      "description": "Helper functions for V8 coverage files.",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40bcoe/v8-coverage@1.0.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@bcoe/v8-coverage/-/v8-coverage-1.0.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "eb300193f10203f418482435346895c306d07ab50267e4d06e9eb843702099f36fbab1c7d23f13b576b5a9b4a15c0eaaaa4a408f85795bca4fea62ded6670ca8"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/bcoe/v8-coverage/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git://github.com/bcoe/v8-coverage.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/bcoe/v8-coverage#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=18"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@bcoe/v8-coverage"
         }
       ]
     },
@@ -695,11 +815,11 @@
     },
     {
       "type": "library",
-      "name": "linux-x64",
+      "name": "darwin-arm64",
       "group": "@esbuild",
-      "version": "0.27.3",
-      "bom-ref": "kleiderspendenportal@0.1.0|@esbuild/linux-x64@0.27.3",
-      "description": "The Linux 64-bit binary for esbuild, a JavaScript bundler.",
+      "version": "0.28.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|@esbuild/darwin-arm64@0.28.2",
+      "description": "The macOS ARM 64-bit binary for esbuild, a JavaScript bundler.",
       "scope": "optional",
       "licenses": [
         {
@@ -709,15 +829,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40esbuild/linux-x64@0.27.3",
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.28.2",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@esbuild/linux-x64/-/linux-x64-0.27.3.tgz",
+          "url": "https://registry.npmjs.org/@esbuild/darwin-arm64/-/darwin-arm64-0.28.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "0b38bccb35d458841802d2ffdb2eafa20111f29bdcb0eb24e5ca702f81a4e6726a1f9519895072218f04a2b9b9475de0abe0d0298834f89c90a32b4b41ab3874"
+              "content": "9f82aa90e42badac4725c82333546fc1b8a07d028828956933bc69f8ab318b2512ad17485e7b7bdd586b3c0c747d5e388607e62152a3c4c37d275b798f249593"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -749,7 +869,7 @@
         },
         {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/@esbuild/linux-x64"
+          "value": "node_modules/@esbuild/darwin-arm64"
         }
       ]
     },
@@ -1417,8 +1537,8 @@
       "type": "library",
       "name": "core",
       "group": "@humanfs",
-      "version": "0.19.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|@humanfs/core@0.19.1",
+      "version": "0.19.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|@humanfs/core@0.19.2",
       "author": "Nicholas C. Zakas",
       "description": "The core of the humanfs library.",
       "licenses": [
@@ -1429,15 +1549,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40humanfs/core@0.19.1",
+      "purl": "pkg:npm/%40humanfs/core@0.19.2",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@humanfs/core/-/core-0.19.1.tgz",
+          "url": "https://registry.npmjs.org/@humanfs/core/-/core-0.19.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e43c90e3ed49114cde8de2b524620272275ec9f51b1a2c604bd8cd81ec799ea916f9c63b59987106282689e379427c3d668b123550bd2902b26fe194686c8a50"
+              "content": "5215cd9be08531671b0a15f2c05c249a1aa3b373d10a67126bf85f0602c86fba10e4735bd704b489c5ac1ad48050d81e7c7788f9e06b03c2357f199b1ec19dbc"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1477,8 +1597,8 @@
       "type": "library",
       "name": "node",
       "group": "@humanfs",
-      "version": "0.16.7",
-      "bom-ref": "kleiderspendenportal@0.1.0|@humanfs/node@0.16.7",
+      "version": "0.16.8",
+      "bom-ref": "kleiderspendenportal@0.1.0|@humanfs/node@0.16.8",
       "author": "Nicholas C. Zakas",
       "description": "The Node.js bindings of the humanfs library.",
       "licenses": [
@@ -1489,15 +1609,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40humanfs/node@0.16.7",
+      "purl": "pkg:npm/%40humanfs/node@0.16.8",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@humanfs/node/-/node-0.16.7.tgz",
+          "url": "https://registry.npmjs.org/@humanfs/node/-/node-0.16.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "ff3531fb23ac22b1b8638dc4876a5e0de282c6546dfe0113e9a1df68aa6eab6ebba977580c55625477cc68bcb28193a79749065b114882c072f1016e4cb51711"
+              "content": "804d5e40d67747efa44f3154a5d1a5a66cbc903643fcc2f21ea0f0aa3915408d0931d2350f9d6ccb51fde7c3cd5d890cdab01a73b7b9fc29c8299ac7b4f87705"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -1530,6 +1650,66 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@humanfs/node"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "types",
+      "group": "@humanfs",
+      "version": "0.15.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|@humanfs/types@0.15.0",
+      "author": "Nicholas C. Zakas",
+      "description": "The TypeScript types for the hfs project.",
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40humanfs/types@0.15.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@humanfs/types/-/types-0.15.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "659d70d1aa10930b94b82ed87feeec75e68d7ea42288b71245b7c8d3ca00c6a2eda5742bf402155fb032ec72c3ba22d801a14fbbca0160dabf4088bd5111c9dd"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/humanwhocodes/humanfs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/humanwhocodes/humanfs.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/humanwhocodes/humanfs#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=18.18.0"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@humanfs/types"
         }
       ]
     },
@@ -1715,6 +1895,182 @@
     },
     {
       "type": "library",
+      "name": "schema",
+      "group": "@istanbuljs",
+      "version": "0.1.6",
+      "bom-ref": "kleiderspendenportal@0.1.0|@istanbuljs/schema@0.1.6",
+      "author": "Corey Farrell",
+      "description": "Schemas describing various structures used by nyc and istanbuljs",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40istanbuljs/schema@0.1.6",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@istanbuljs/schema/-/schema-0.1.6.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "f9283a18247fc32d684a640316ae0b4030219b71132a7a2bc4dfb2e676cb50b391dcfd1cd787f65aeaf38f7ff1a8f5ed6ac2c57c7779891150ec026de0a1f673"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/schema/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/istanbuljs/schema.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/schema#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=8"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@istanbuljs/schema"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "gen-mapping",
+      "group": "@jridgewell",
+      "version": "0.3.13",
+      "bom-ref": "kleiderspendenportal@0.1.0|@jridgewell/gen-mapping@0.3.13",
+      "author": "Justin Ridgewell",
+      "description": "Generate source maps",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell/gen-mapping@0.3.13",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@jridgewell/gen-mapping/-/gen-mapping-0.3.13.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "da492dffb9e227a32010fc45d1b61d43a7ad65a03e7d0bc370b29c921cb5c8840ecdaa0a8c10634a3eb7fda2d58d8137aa146de5dbccfae5327c283a50a0816c"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/jridgewell/sourcemaps/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/jridgewell/sourcemaps.git#packages/gen-mapping",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/jridgewell/sourcemaps/tree/main/packages/gen-mapping",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@jridgewell/gen-mapping"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "resolve-uri",
+      "group": "@jridgewell",
+      "version": "3.1.3",
+      "bom-ref": "kleiderspendenportal@0.1.0|@jridgewell/resolve-uri@3.1.3",
+      "author": "Justin Ridgewell",
+      "description": "Resolve a URI relative to an optional base URI",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell/resolve-uri@3.1.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@jridgewell/resolve-uri/-/resolve-uri-3.1.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9614ed8eda0402b5818e2b26b5f4bbeb54bd1e5ca7fa7219a8e6556286755e7f363cc34c56793e8e3fcd842e1f017193b3bc9d38d709891e6fc90053303bb6ee"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/jridgewell/resolve-uri/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/jridgewell/resolve-uri.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/jridgewell/resolve-uri#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=6.0.0"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@jridgewell/resolve-uri"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "sourcemap-codec",
       "group": "@jridgewell",
       "version": "1.5.5",
@@ -1762,6 +2118,62 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/@jridgewell/sourcemap-codec"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "trace-mapping",
+      "group": "@jridgewell",
+      "version": "0.3.31",
+      "bom-ref": "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31",
+      "author": "Justin Ridgewell",
+      "description": "Trace the original position through a source map",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40jridgewell/trace-mapping@0.3.31",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@jridgewell/trace-mapping/-/trace-mapping-0.3.31.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "cf3351f9275048327373c8e869e3fc410a0242bf0db98c76748232b65d507811191c9f6e5ba85e6ecad881bcfc849c1441aa374d608cb667d5f0dbb5b7038b03"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/jridgewell/sourcemaps/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/jridgewell/sourcemaps.git#packages/trace-mapping",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/jridgewell/sourcemaps/tree/main/packages/trace-mapping",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@jridgewell/trace-mapping"
         }
       ]
     },
@@ -1988,10 +2400,10 @@
     },
     {
       "type": "library",
-      "name": "rollup-linux-x64-gnu",
+      "name": "rollup-darwin-arm64",
       "group": "@rollup",
       "version": "4.59.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-gnu@4.59.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|@rollup/rollup-darwin-arm64@4.59.0",
       "author": "Lukas Taegert-Atkinson",
       "description": "Native bindings for Rollup",
       "scope": "optional",
@@ -2003,15 +2415,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.59.0",
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.59.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.59.0.tgz",
+          "url": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.59.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "dc01e6b50abfa6936e52ca4a025bc0f07b4bc9b9037e590cb8b2b80cfa3bec37ed8516fbd55f38fdce0c9562578b1673e2eaee207e2e69ad3b22aa00906eb87e"
+              "content": "5b63ec9db87527c649c34c4a01df3374d805f4744b91d5b0c1d5aab9b495934a54b909281e7bfbaf1e06885f6b4f8b790c864602c0a89d113703109d2789bcae"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2039,64 +2451,7 @@
         },
         {
           "name": "cdx:npm:package:path",
-          "value": "node_modules/@rollup/rollup-linux-x64-gnu"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "rollup-linux-x64-musl",
-      "group": "@rollup",
-      "version": "4.59.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-musl@4.59.0",
-      "author": "Lukas Taegert-Atkinson",
-      "description": "Native bindings for Rollup",
-      "scope": "optional",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.59.0",
-      "externalReferences": [
-        {
-          "url": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.59.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "d94762c12ffd713031eea214641fdf5ad4e8270bedd156e8d339a762dec40f7e4a3e0d77434ca6d60e38d931cb0bb57223a25f6133f83e248e5b2a0c755dbfc6"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        },
-        {
-          "url": "https://github.com/rollup/rollup/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "git+https://github.com/rollup/rollup.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://rollupjs.org/",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/@rollup/rollup-linux-x64-musl"
+          "value": "node_modules/@rollup/rollup-darwin-arm64"
         }
       ]
     },
@@ -2382,10 +2737,66 @@
     },
     {
       "type": "library",
+      "name": "coverage-v8",
+      "group": "@vitest",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/coverage-v8@3.2.7",
+      "author": "Anthony Fu",
+      "description": "V8 coverage provider for Vitest",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/%40vitest/coverage-v8@3.2.7",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/@vitest/coverage-v8/-/coverage-v8-3.2.7.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "344196252d9736ed8f7d12d0c0e3b70932a3d6d4c44f1341764e39e2f0f154187125884f680fde4b49c023473ed449753fb6bad33f3e8be66b4281844b07862a"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/vitest-dev/vitest/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/vitest-dev/vitest.git#packages/coverage-v8",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://github.com/vitest-dev/vitest/tree/main/packages/coverage-v8#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/@vitest/coverage-v8"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "expect",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/expect@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/expect@3.2.7",
       "description": "Jest's expect matchers as a Chai plugin",
       "licenses": [
         {
@@ -2395,15 +2806,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/expect@3.2.4",
+      "purl": "pkg:npm/%40vitest/expect@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/expect/-/expect-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/expect/-/expect-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "228d32c8e46707ab2290596df105b92bbb256383a3a8d5fd8e6250d3640375af25c8ce81e68360556a12a0a3da73cfe4827094cee1d02ab48bb6efee3aaaab8a"
+              "content": "13c7815da2a26eebc7da949912b3a37556f9bc5e0f6ca61cae796e053631124d65fd5861c1983591942c76d8eaf82b05e4217275fd91764cfb8c31ca4a2b22df"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2439,8 +2850,8 @@
       "type": "library",
       "name": "mocker",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7",
       "description": "Vitest module mocker implementation",
       "licenses": [
         {
@@ -2450,15 +2861,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/mocker@3.2.4",
+      "purl": "pkg:npm/%40vitest/mocker@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/mocker/-/mocker-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/mocker/-/mocker-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e3aaf24c4f5164efeb7c377ba44a8597b7adbb2cde93312151b4d6dc1be678efc170230482ae7d04a85e9377570d68008f8a0c2ba3998bebd1af5c0f5baaa311"
+              "content": "4ebaf48583bd08cdd68fa92c5874612bd219a4863ac1330ee6efcca97bab3314f9eec58168e3c4b4fdceabad22859ba1e49b226a029fcfde4e7317443fa741ac"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2494,7 +2905,7 @@
           "type": "library",
           "name": "estree-walker",
           "version": "3.0.3",
-          "bom-ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4|estree-walker@3.0.3",
+          "bom-ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7|estree-walker@3.0.3",
           "author": "Rich Harris",
           "description": "Traverse an ESTree-compliant AST",
           "licenses": [
@@ -2551,8 +2962,8 @@
       "type": "library",
       "name": "pretty-format",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.7",
       "description": "Fork of pretty-format with support for ESM",
       "licenses": [
         {
@@ -2562,15 +2973,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/pretty-format@3.2.4",
+      "purl": "pkg:npm/%40vitest/pretty-format@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/pretty-format/-/pretty-format-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2153598a4f085512514ebf5fc658ad30a78979714514dd09681f4f1cf190f0d2906c6a5f8e54f1f733b845e7cdf20a7b7aa8cdcbc9f22b7359981cce3de231b4"
+              "content": "2941e5c2a56ed2c4658427723dd43fc01a137d16a18d4932d4cb9b3a6630f5f59f219cb580da07a6e69a4013c068c69561d4181c92eeaf38fc1020a3e4ec13a8"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2606,8 +3017,8 @@
       "type": "library",
       "name": "runner",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/runner@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/runner@3.2.7",
       "description": "Vitest test runner",
       "licenses": [
         {
@@ -2617,15 +3028,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/runner@3.2.4",
+      "purl": "pkg:npm/%40vitest/runner@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/runner/-/runner-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/runner/-/runner-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a2e91f293f4c938d4bade116d3dbede397fcc31ec3a2b76859464c61d63f732024ef0e535a44d108d65817bb17ee7db007b8f218097be0ec60c213e029aa8331"
+              "content": "b01f72e28be5b6840ff966943f0992c4ef56220f4883af780e2e4f6a554fb181e4940744d36ee67a1a56176490495abe93ab0581a8af6d38d327064b4876de74"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2661,8 +3072,8 @@
       "type": "library",
       "name": "snapshot",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.7",
       "description": "Vitest snapshot manager",
       "licenses": [
         {
@@ -2672,15 +3083,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/snapshot@3.2.4",
+      "purl": "pkg:npm/%40vitest/snapshot@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/snapshot/-/snapshot-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "74462d4bba903f60a3536ed0042e6850ec4b13fbf978b906a8f13464a1080c632ce2f2967bb22380b39e6ae1ec4740f962ebb270644ee684915e7c27980efc7d"
+              "content": "ec2f8cc12870b41488e41bb0a32837b3f898d5e1cbf4f2807fe3b5c1587f4dd9e35d4b64a0bffd610b6b7bdd22e0cb4d5cce9e74fd70276cce0697c2ca1212ee"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2716,8 +3127,8 @@
       "type": "library",
       "name": "spy",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/spy@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/spy@3.2.7",
       "description": "Lightweight Jest compatible spy implementation",
       "licenses": [
         {
@@ -2727,15 +3138,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/spy@3.2.4",
+      "purl": "pkg:npm/%40vitest/spy@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/spy/-/spy-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/spy/-/spy-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "bc07dab0239ee8020aef488fe540f5d40738b22354349f62ffd3d9dcd2b1d3bb06eac53179a8352d674dacc59e28a6012e5cee2be1a7eb961de67c8be9db3e9f"
+              "content": "436790188e9dd8bfe106d674a8db8a7001a277af172ba72fd71b2868899ae8f6898473e8a9c109858a5767fe66c8232a90d82d3fa50ab8185b7349c72a7ae4b9"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2771,8 +3182,8 @@
       "type": "library",
       "name": "utils",
       "group": "@vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/utils@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vitest/utils@3.2.7",
       "description": "Shared Vitest utility functions",
       "licenses": [
         {
@@ -2782,15 +3193,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vitest/utils@3.2.4",
+      "purl": "pkg:npm/%40vitest/utils@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vitest/utils/-/utils-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/@vitest/utils/-/utils-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "7c1d95d0916b41232c0a8f47892ab7133a5dbf8898697446d52c7c79d5f7330c5fc8d9fcde62a21b339c1fe164c6de0c1f1af7cb8d9f422d68780227aa05f640"
+              "content": "c7a04339deddca8dcf14b63723dfc7276e57ffa3aeae1197936fc1f6039934f17b5c35637812b8934d65404e6ebc3a5bba1784ae1f75a98b84d44d8e1232b747"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2826,8 +3237,8 @@
       "type": "library",
       "name": "compiler-core",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.48",
       "author": "Evan You",
       "description": "@vue/compiler-core",
       "licenses": [
@@ -2838,15 +3249,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/compiler-core@3.5.29",
+      "purl": "pkg:npm/%40vue/compiler-core@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/compiler-core/-/compiler-core-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/compiler-core/-/compiler-core-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "72eccf843f1fc111e4f0819f998691e1e11ee1c0322442fae8ebdefd664bef258d2f5df89ea2dd7522f035122c1659e75b590afa9f02937be21670b47215c25f"
+              "content": "0a65d00926f750933017390a5357c78faabf01bdfa06c3707d299e1c5d4bd4344d546c24cce855a0816d35bde8ae8d04db83a86562a9da601efcb622df03c58e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2878,8 +3289,8 @@
       "type": "library",
       "name": "compiler-dom",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.48",
       "author": "Evan You",
       "description": "@vue/compiler-dom",
       "licenses": [
@@ -2890,15 +3301,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/compiler-dom@3.5.29",
+      "purl": "pkg:npm/%40vue/compiler-dom@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/compiler-dom/-/compiler-dom-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/compiler-dom/-/compiler-dom-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "9f41b9a3b477b815665718d3218733ee8bebf2ccbb40e6c51bc390277c460833616c6eb46e23ff3f92a7c98f0d2ddf353ae4f55897e51bb37829660769e79a22"
+              "content": "28338882826e521ea4c85a4d2c6ecccb676a499aa53deb5d8d3eec1576b95a356058ad3b0e50432b5ee0aa16fbb9cb7f3846b10c9f7e09b40a5456e60d988611"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2930,8 +3341,8 @@
       "type": "library",
       "name": "compiler-sfc",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.48",
       "author": "Evan You",
       "description": "@vue/compiler-sfc",
       "licenses": [
@@ -2942,15 +3353,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/compiler-sfc@3.5.29",
+      "purl": "pkg:npm/%40vue/compiler-sfc@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/compiler-sfc/-/compiler-sfc-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/compiler-sfc/-/compiler-sfc-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a096613795c9b37e46cebe7413cda383671875943bf30130bd13ba63add3bcb55373eeb1202cc91cfd5421e71d48f3d821b91abad3416a70e25986bae1048520"
+              "content": "aeb8d119f0760c9e3ab3ae5963b7578ecc5a1b8e229d25047a63d8a74e9689b4c54226fcfbb966fde456baf83978e4fff3ec4aff6e0214a1e0de78a124bbf115"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -2982,8 +3393,8 @@
       "type": "library",
       "name": "compiler-ssr",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.48",
       "author": "Evan You",
       "description": "@vue/compiler-ssr",
       "licenses": [
@@ -2994,15 +3405,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/compiler-ssr@3.5.29",
+      "purl": "pkg:npm/%40vue/compiler-ssr@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/compiler-ssr/-/compiler-ssr-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/compiler-ssr/-/compiler-ssr-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "63f01125913a7e98f32f9187fe98499ac170c7783ab762a61ca1f1e6af8c2e5da47a77000ca22b847e4c2c5e871e944c9a5440601452befdf8ecc7a97f5cd537"
+              "content": "af1b9d3206d765ff237f4fe652c0ad11977c8bf335d9a69285d0c0ae298a4ccab9dac684c5d1ac091df7cadef2952247c03155177599a7f2069df44200c14dd5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3086,8 +3497,8 @@
       "type": "library",
       "name": "reactivity",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.48",
       "author": "Evan You",
       "description": "@vue/reactivity",
       "licenses": [
@@ -3098,15 +3509,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/reactivity@3.5.29",
+      "purl": "pkg:npm/%40vue/reactivity@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/reactivity/-/reactivity-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/reactivity/-/reactivity-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cdcac035cad175c2ed9866444c1c56a8892841e8bc1da169656c7f1872b1c7bf4966c899f23d5dbb455426dbb87898e016f53f88a2f99515c55e4b15988fb90c"
+              "content": "591c5d14b3eaf27131eff8ccc7af46dfa384e362b9793a9362eff68f406af829da0a731696e591ac54cb08aceee61542fed4c1c15bc0125851db078b9d5898fe"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3138,8 +3549,8 @@
       "type": "library",
       "name": "runtime-core",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.48",
       "author": "Evan You",
       "description": "@vue/runtime-core",
       "licenses": [
@@ -3150,15 +3561,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/runtime-core@3.5.29",
+      "purl": "pkg:npm/%40vue/runtime-core@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/runtime-core/-/runtime-core-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/runtime-core/-/runtime-core-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f03a56d907ddc0858e2eab6c35c76ce2cf9083049a1d2258fd251ed382e9b626a7510ff4c62e8a56cbbfa58561f873b735356f5498c83cbdade8675e29b4b82e"
+              "content": "6984740b0ac2a6639b0b3bffcc05665d31c6626c00360a1b66884bc3b0073fc23172d726de922feb63fc1606209f44a265fa8541e5d445841c91fd2c05b2325a"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3190,8 +3601,8 @@
       "type": "library",
       "name": "runtime-dom",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.48",
       "author": "Evan You",
       "description": "@vue/runtime-dom",
       "licenses": [
@@ -3202,15 +3613,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/runtime-dom@3.5.29",
+      "purl": "pkg:npm/%40vue/runtime-dom@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/runtime-dom/-/runtime-dom-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/runtime-dom/-/runtime-dom-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "007bef244b5c63db70fee93eb3f6112d2971c509ea9c0923aaf2b6e5988ce029650995b3125440a109c2338da6f401d12cd27aa1eda40b90c2803e0051d96f5e"
+              "content": "bf2a633f7b116407f37c88cb8de169daeeeac2d429b9015a30bd5fb97b7a951b989792f9b2cb891121cb3bf9cef62e4be6f06bddbadfd0277eee0a8899e62ef8"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3242,8 +3653,8 @@
       "type": "library",
       "name": "server-renderer",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.48",
       "author": "Evan You",
       "description": "@vue/server-renderer",
       "licenses": [
@@ -3254,15 +3665,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/server-renderer@3.5.29",
+      "purl": "pkg:npm/%40vue/server-renderer@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/server-renderer/-/server-renderer-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/server-renderer/-/server-renderer-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "1bfd64e962b932eb0b95bc5213661372a0007b34be56ec0784ebcbc762a7414ec6db3087e8a21bfb95b2b7a52332aedadea3f33448c95ecd61bc0c43725407fa"
+              "content": "f20f1c8fe078bf8169bac16af465127cae0c5447a5300a3ed0a5b541bf53e0c8210007e5d472fb424bddb10587a31712c29490af05e29e2a898ae89f49bf6b2a"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3294,8 +3705,8 @@
       "type": "library",
       "name": "shared",
       "group": "@vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|@vue/shared@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|@vue/shared@3.5.48",
       "author": "Evan You",
       "description": "internal utils shared across @vue packages",
       "licenses": [
@@ -3306,15 +3717,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/%40vue/shared@3.5.29",
+      "purl": "pkg:npm/%40vue/shared@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/@vue/shared/-/shared-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/@vue/shared/-/shared-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "c3b491d00e73c910722fd5d49027dd2eceedf5738753227aeea3c64233a8bb7a7a1af05e056f805635149a5c6d6783c861a46f13ed4b98ae383b8b9a8e567072"
+              "content": "8a450738e29753eb70da46cf5aa121fbeac839769cfebb8eed10849fe89057442bb706544dd06b7e6c7e8b9e10c8d5cb331e452b1b57717f2326897003559583"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -3400,9 +3811,9 @@
     {
       "type": "library",
       "name": "abbrev",
-      "version": "2.0.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|abbrev@2.0.0",
-      "author": "GitHub Inc.",
+      "version": "1.1.1",
+      "bom-ref": "kleiderspendenportal@0.1.0|abbrev@1.1.1",
+      "author": "Isaac Z. Schlueter",
       "description": "Like ruby's abbrev module, but in js",
       "licenses": [
         {
@@ -3412,40 +3823,36 @@
           }
         }
       ],
-      "purl": "pkg:npm/abbrev@2.0.0",
+      "purl": "pkg:npm/abbrev@1.1.1",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/abbrev/-/abbrev-2.0.0.tgz",
+          "url": "https://registry.npmjs.org/abbrev/-/abbrev-1.1.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "ebf9a1d44daed98804b021dd634631e685beeb581953ed6f5daa221c7ae929eb9134d805bd2fbf8ebc07890841e5aa407f9a01ed407b135f689764762ca1fc85"
+              "content": "9e77bdfc8890fe1cc8858ea97439db06dcfb0e33d32ab634d0fff3bcf4a6e69385925eb1b86ac69d79ff56d4cd35f36d01f67dff546d7a192ccd4f6a7138a2d1"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
         },
         {
-          "url": "https://github.com/npm/abbrev-js/issues",
+          "url": "https://github.com/isaacs/abbrev-js/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "git+https://github.com/npm/abbrev-js.git",
+          "url": "git+ssh://git@github.com/isaacs/abbrev-js.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/npm/abbrev-js#readme",
+          "url": "https://github.com/isaacs/abbrev-js#readme",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         }
       ],
       "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": "^14.17.0 || ^16.13.0 || >=18.0.0"
-        },
         {
           "name": "cdx:npm:package:development",
           "value": "true"
@@ -3910,6 +4317,118 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/assertion-error"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "ast-v8-to-istanbul",
+      "version": "0.3.12",
+      "bom-ref": "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12",
+      "author": "Ari Perkkiö",
+      "description": "AST-aware v8-to-istanbul",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/ast-v8-to-istanbul@0.3.12",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/ast-v8-to-istanbul/-/ast-v8-to-istanbul-0.3.12.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "051442f1545963647867894520bdf93303579b056a062b72bce230113b6c092c2f8e5d0876016ccbd36175a03a8fbe2751db49265232a5e461a436a6d7d5aade"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/AriPerkkio/ast-v8-to-istanbul",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/AriPerkkio/ast-v8-to-istanbul.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/AriPerkkio/ast-v8-to-istanbul",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/ast-v8-to-istanbul"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "estree-walker",
+          "version": "3.0.3",
+          "bom-ref": "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12|estree-walker@3.0.3",
+          "author": "Rich Harris",
+          "description": "Traverse an ESTree-compliant AST",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/estree-walker@3.0.3",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/estree-walker/-/estree-walker-3.0.3.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "ed150a7d781230c933b7a66e5e6a9aa4ebab2c63cf7e08fa97db9167b9511a896f934cb6ca871cdf92dd731282e4f419767d8332a8a8010d8da1672b4ca9a6ea"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/Rich-Harris/estree-walker/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git+https://github.com/Rich-Harris/estree-walker.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/Rich-Harris/estree-walker#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/ast-v8-to-istanbul/node_modules/estree-walker"
+            }
+          ]
         }
       ]
     },
@@ -4701,8 +5220,8 @@
     {
       "type": "library",
       "name": "cross-spawn",
-      "version": "7.0.6",
-      "bom-ref": "kleiderspendenportal@0.1.0|cross-spawn@7.0.6",
+      "version": "7.1.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|cross-spawn@7.1.2",
       "author": "André Cruz",
       "description": "Cross platform child_process#spawn and child_process#spawnSync",
       "licenses": [
@@ -4713,15 +5232,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/cross-spawn@7.0.6",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.0.6.tgz",
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "b95d903963f69d6ceccb668ca7c69189b862f5d9731791e0879487681f4e893184c834e2249cb1d2ecb9d505ddc966ed00736e6b85c9cd429c6b73b3294777bc"
+              "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -4754,65 +5273,6 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/cross-spawn"
-        }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "cssesc",
-      "version": "3.0.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|cssesc@3.0.0",
-      "author": "Mathias Bynens",
-      "description": "A JavaScript library for escaping CSS strings and identifiers while generating the shortest possible ASCII-only output.",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
-      ],
-      "purl": "pkg:npm/cssesc@3.0.0",
-      "externalReferences": [
-        {
-          "url": "https://registry.npmjs.org/cssesc/-/cssesc-3.0.0.tgz",
-          "type": "distribution",
-          "hashes": [
-            {
-              "alg": "SHA-512",
-              "content": "fd36ff25c8cad75d67352706a1be4c36db27b4d3356823540e2a41fd39306458720ebac4e3b48ec7fd7cc05d9b6e381cdd9cc248a5b54f99ede446c5a00cff56"
-            }
-          ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-        },
-        {
-          "url": "https://github.com/mathiasbynens/cssesc/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
-        },
-        {
-          "url": "git+https://github.com/mathiasbynens/cssesc.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://mths.be/cssesc",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=4"
-        },
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/cssesc"
         }
       ]
     },
@@ -4877,8 +5337,8 @@
     {
       "type": "library",
       "name": "csstype",
-      "version": "3.2.3",
-      "bom-ref": "kleiderspendenportal@0.1.0|csstype@3.2.3",
+      "version": "3.2.4",
+      "bom-ref": "kleiderspendenportal@0.1.0|csstype@3.2.4",
       "author": "Fredrik Nicol",
       "description": "Strict TypeScript and Flow types for style based on MDN data",
       "licenses": [
@@ -4889,15 +5349,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/csstype@3.2.3",
+      "purl": "pkg:npm/csstype@3.2.4",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz",
+          "url": "https://registry.npmjs.org/csstype/-/csstype-3.2.4.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "cf51c629c632db103c00641fc2b9f43c0cbe3c1ed7fc64a3dd45495bda8aca7e37c566be825e675e6538aaa2cc4735952c50bc2aeb145fc4ffd240a2398a4021"
+              "content": "3e829aa0fcd06a99c4a2a5129c7c75bba5ba92ef0254480ab27a669b35379b59f09227693c143c57f66adbe6d636bb0e2a828bc1319d6f1eb117b0573f5ccb55"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5270,8 +5730,8 @@
     {
       "type": "library",
       "name": "editorconfig",
-      "version": "1.0.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4",
+      "version": "1.0.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7",
       "author": "EditorConfig Team",
       "description": "EditorConfig File Locator and Interpreter for Node.js",
       "licenses": [
@@ -5282,15 +5742,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/editorconfig@1.0.4",
+      "purl": "pkg:npm/editorconfig@1.0.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/editorconfig/-/editorconfig-1.0.4.tgz",
+          "url": "https://registry.npmjs.org/editorconfig/-/editorconfig-1.0.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2fd41ed3c2964e5a98315bcc71322f300765d5c0d4b9bcd13582fe59f0386cb0cc1dee277a62a4a666339339c4d45c0b2aed04126cbaa1b8102b3309ae0e31f5"
+              "content": "7b418eb6afda4d085574dc8353d7b4dbec33f680c333e488390c56304d90463cd15f9cb22c0b870c4fb4684f2f1dbf57442f170f7ede3b6bb9efe174f49a8587"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5329,8 +5789,8 @@
         {
           "type": "library",
           "name": "brace-expansion",
-          "version": "2.0.2",
-          "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4|brace-expansion@2.0.2",
+          "version": "2.1.8",
+          "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7|brace-expansion@2.1.8",
           "author": "Julian Gruber",
           "description": "Brace expansion as known from sh/bash",
           "licenses": [
@@ -5341,15 +5801,15 @@
               }
             }
           ],
-          "purl": "pkg:npm/brace-expansion@2.0.2",
+          "purl": "pkg:npm/brace-expansion@2.1.8",
           "externalReferences": [
             {
-              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.0.2.tgz",
+              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.8.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "26dd2f1f233e8e6501aa88c1ec4d4d21869db74bc8d10c63c5dd9312b5bde300f3f84d8b026e6f28c5d7c20e996414c73ee5250e0407297be318175f705d590d"
+                  "content": "067943cc3610a29953b194af3e2f3a08dce66dc6f4ed7f2e7d1f1f935ce2bda8842655c9922ab5310c830959a559cb166e3e9a597a879ebc307af6eb9bf49a8a"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5384,8 +5844,8 @@
         {
           "type": "library",
           "name": "minimatch",
-          "version": "9.0.1",
-          "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4|minimatch@9.0.1",
+          "version": "9.0.9",
+          "bom-ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7|minimatch@9.0.9",
           "author": "Isaac Z. Schlueter",
           "description": "a glob matcher in javascript",
           "licenses": [
@@ -5396,15 +5856,15 @@
               }
             }
           ],
-          "purl": "pkg:npm/minimatch@9.0.1",
+          "purl": "pkg:npm/minimatch@9.0.9",
           "externalReferences": [
             {
-              "url": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.1.tgz",
+              "url": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "d235a12690ff31d84f5f03ee8919026df61f48aa76aa79f678e736efda88edffa8b25fe5fa9aca4abbe1835e7bcd262fc7fd679a09f636a753ea4d99ef3487f7"
+                  "content": "381c0137d00be1daa61139694b6cdab31faf4de59c956ce46e57d993b2930398f78de38e373fed4429d9a26532bcd83cdf02f966ff52b3a1cc2570202fc47662"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -5610,8 +6070,8 @@
     {
       "type": "library",
       "name": "esbuild",
-      "version": "0.27.3",
-      "bom-ref": "kleiderspendenportal@0.1.0|esbuild@0.27.3",
+      "version": "0.28.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|esbuild@0.28.2",
       "description": "An extremely fast JavaScript and CSS bundler and minifier.",
       "licenses": [
         {
@@ -5621,15 +6081,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/esbuild@0.27.3",
+      "purl": "pkg:npm/esbuild@0.28.2",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.27.3.tgz",
+          "url": "https://registry.npmjs.org/esbuild/-/esbuild-0.28.2.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f15c0c9f218238d22ce9c5ae7b621da47c479c08f3c67c3666becc915c41daf8e64368afa8615be0b106dd2327bf419bd85fc6ff6c80f3351a88bd60cb00c20a"
+              "content": "1ca54b4bc76f208fb1a0a5bd926ab16d12ab9d61177c926bfc56618499a2a880747b4e7740d605a8e068b9330efe4e6c203e0cbc28940afbfc6fd338877db020"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6818,8 +7278,8 @@
     {
       "type": "library",
       "name": "flatted",
-      "version": "3.3.3",
-      "bom-ref": "kleiderspendenportal@0.1.0|flatted@3.3.3",
+      "version": "3.6.1",
+      "bom-ref": "kleiderspendenportal@0.1.0|flatted@3.6.1",
       "author": "Andrea Giammarchi",
       "description": "A super light and fast circular JSON parser.",
       "licenses": [
@@ -6830,15 +7290,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/flatted@3.3.3",
+      "purl": "pkg:npm/flatted@3.6.1",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/flatted/-/flatted-3.3.3.tgz",
+          "url": "https://registry.npmjs.org/flatted/-/flatted-3.6.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "197fb2b30e0f042cf43f3a2c1c37a964600d12e14230bae7453884cbd31c1a39a409063046ae00fd7efce86fdf8ccffe3a3b16494d59ad8e6ac8045998efeec2"
+              "content": "cbe752000a3cadcc75fd1e99dd76d990d3766e8bbb9f1f8485e995a92a6494165d2c2c496ed086e169ee197ac36a7a4586df2e99b374fb804b95ff30b43a0b86"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -6926,6 +7386,120 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/foreground-child"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fs.realpath",
+      "version": "1.0.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|fs.realpath@1.0.0",
+      "author": "Isaac Z. Schlueter",
+      "description": "Use node's fs.realpath, but fall back to the JS implementation if the native one fails",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/fs.realpath@1.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/fs.realpath/-/fs.realpath-1.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "38ed291f694ae9ad2166701d6aee48b731cf23aa5496f23b8cc567c54411b70e28c05db093c94e49a6ed1830933f81a0ae0d8c6c69d63bd5fc2b5b78f9f18c0f"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/isaacs/fs.realpath/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/isaacs/fs.realpath.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/isaacs/fs.realpath#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/fs.realpath"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "fsevents",
+      "version": "2.3.3",
+      "bom-ref": "kleiderspendenportal@0.1.0|fsevents@2.3.3",
+      "description": "Native Access to MacOS FSEvents",
+      "scope": "optional",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "e71a037d7f9f2fb7da0139da82658fa5b16dc21fd1efb5a630caaa1c64bae42defbc1d181eb805f81d58999df8e35b4c8f99fade4d36d765cda09c339617df43"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/fsevents/fsevents/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/fsevents/fsevents.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/fsevents/fsevents",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": "^8.16.0 || ^10.6.0 || >=11.0.0"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/fsevents"
         }
       ]
     },
@@ -7045,67 +7619,10 @@
       "components": [
         {
           "type": "library",
-          "name": "balanced-match",
-          "version": "4.0.4",
-          "bom-ref": "kleiderspendenportal@0.1.0|glob@10.5.0|balanced-match@4.0.4",
-          "description": "Match balanced character pairs, like \"{\" and \"}\"",
-          "licenses": [
-            {
-              "license": {
-                "id": "MIT",
-                "acknowledgement": "declared"
-              }
-            }
-          ],
-          "purl": "pkg:npm/balanced-match@4.0.4",
-          "externalReferences": [
-            {
-              "url": "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz",
-              "type": "distribution",
-              "hashes": [
-                {
-                  "alg": "SHA-512",
-                  "content": "04bae011c453c17da8ea01b118e08dc8cbc64a9df96287ee633c3d87520c4d198aaadb40659554ebb6dd6fd3ebdaf50703cfa3de2dad25f8cee82ebee26c864c"
-                }
-              ],
-              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
-            },
-            {
-              "url": "https://github.com/juliangruber/balanced-match/issues",
-              "type": "issue-tracker",
-              "comment": "as detected from PackageJson property \"bugs.url\""
-            },
-            {
-              "url": "git://github.com/juliangruber/balanced-match.git",
-              "type": "vcs",
-              "comment": "as detected from PackageJson property \"repository.url\""
-            },
-            {
-              "url": "https://github.com/juliangruber/balanced-match#readme",
-              "type": "website",
-              "comment": "as detected from PackageJson property \"homepage\""
-            }
-          ],
-          "properties": [
-            {
-              "name": "cdx:npm:package:constraint:engine:node",
-              "value": "18 || 20 || >=22"
-            },
-            {
-              "name": "cdx:npm:package:development",
-              "value": "true"
-            },
-            {
-              "name": "cdx:npm:package:path",
-              "value": "node_modules/glob/node_modules/balanced-match"
-            }
-          ]
-        },
-        {
-          "type": "library",
           "name": "brace-expansion",
-          "version": "5.0.3",
-          "bom-ref": "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@5.0.3",
+          "version": "2.1.8",
+          "bom-ref": "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@2.1.8",
+          "author": "Julian Gruber",
           "description": "Brace expansion as known from sh/bash",
           "licenses": [
             {
@@ -7115,15 +7632,15 @@
               }
             }
           ],
-          "purl": "pkg:npm/brace-expansion@5.0.3",
+          "purl": "pkg:npm/brace-expansion@2.1.8",
           "externalReferences": [
             {
-              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.0.3.tgz",
+              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.8.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "7f2e8a266d916b003945c1e42dad73fd272905e03beb6505f4a999431c086c3b5126b80bcccd7475ea4088443e09761ca22a96d7f9bde8e000a247b69c4f4478"
+                  "content": "067943cc3610a29953b194af3e2f3a08dce66dc6f4ed7f2e7d1f1f935ce2bda8842655c9922ab5310c830959a559cb166e3e9a597a879ebc307af6eb9bf49a8a"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7134,21 +7651,17 @@
               "comment": "as detected from PackageJson property \"bugs.url\""
             },
             {
-              "url": "git+ssh://git@github.com/juliangruber/brace-expansion.git",
+              "url": "git://github.com/juliangruber/brace-expansion.git",
               "type": "vcs",
               "comment": "as detected from PackageJson property \"repository.url\""
             },
             {
-              "url": "https://github.com/juliangruber/brace-expansion#readme",
+              "url": "https://github.com/juliangruber/brace-expansion",
               "type": "website",
               "comment": "as detected from PackageJson property \"homepage\""
             }
           ],
           "properties": [
-            {
-              "name": "cdx:npm:package:constraint:engine:node",
-              "value": "18 || 20 || >=22"
-            },
             {
               "name": "cdx:npm:package:development",
               "value": "true"
@@ -7162,8 +7675,8 @@
         {
           "type": "library",
           "name": "minimatch",
-          "version": "9.0.8",
-          "bom-ref": "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.8",
+          "version": "9.0.9",
+          "bom-ref": "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.9",
           "author": "Isaac Z. Schlueter",
           "description": "a glob matcher in javascript",
           "licenses": [
@@ -7174,15 +7687,15 @@
               }
             }
           ],
-          "purl": "pkg:npm/minimatch@9.0.8",
+          "purl": "pkg:npm/minimatch@9.0.9",
           "externalReferences": [
             {
-              "url": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.8.tgz",
+              "url": "https://registry.npmjs.org/minimatch/-/minimatch-9.0.9.tgz",
               "type": "distribution",
               "hashes": [
                 {
                   "alg": "SHA-512",
-                  "content": "ade6240d8b63fdbd7d4dea9b359095e2af6df98c7295ffeb601b0b6f8d925c96ad4efe3fca5ab99448809a103f213a313bb348d94ccd320847a07b9aa839008f"
+                  "content": "381c0137d00be1daa61139694b6cdab31faf4de59c956ce46e57d993b2930398f78de38e373fed4429d9a26532bcd83cdf02f966ff52b3a1cc2570202fc47662"
                 }
               ],
               "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -7394,6 +7907,61 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/html-encoding-sniffer"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "html-escaper",
+      "version": "2.0.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|html-escaper@2.0.2",
+      "author": "Andrea Giammarchi",
+      "description": "fast and safe way to escape and unescape &<>'\" chars",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/html-escaper@2.0.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/html-escaper/-/html-escaper-2.0.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1f688cb5dd08e0cb7979889aa517480e3a7e5f37a55d0d2d144e094bb605c057af5d73263a9f66c8dad4bc28340fac2cf22aa444f05f28781bc228354a694b7e"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/WebReflection/html-escaper/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/WebReflection/html-escaper.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/WebReflection/html-escaper",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/html-escaper"
         }
       ]
     },
@@ -7753,6 +8321,115 @@
     },
     {
       "type": "library",
+      "name": "inflight",
+      "version": "1.0.6",
+      "bom-ref": "kleiderspendenportal@0.1.0|inflight@1.0.6",
+      "author": "Isaac Z. Schlueter",
+      "description": "Add callbacks to requests in flight to avoid async duplication",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/inflight@1.0.6",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/inflight/-/inflight-1.0.6.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "93dd88fdbd3cab8c2f16c71708bbea7ec1c2ae3ac5ef2897b10b8856f544ecdf365b7f9aaa9cee51d05b7e159ccbf159477ff82207e532028b3acbcf0eb18224"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/isaacs/inflight/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/npm/inflight.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/isaacs/inflight",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/inflight"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "inherits",
+      "version": "2.0.4",
+      "bom-ref": "kleiderspendenportal@0.1.0|inherits@2.0.4",
+      "description": "Browser-friendly inheritance fully compatible with standard node.js inherits()",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/inherits@2.0.4",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/inherits/-/inherits-2.0.4.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "93fbc6697e3f6256b75b3c8c0af4d039761e207bea38ab67a8176ecd31e9ce9419cc0b2428c859d8af849c189233dcc64a820578ca572b16b8758799210a9ec1"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/isaacs/inherits/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git://github.com/isaacs/inherits.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/isaacs/inherits#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/inherits"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "ini",
       "version": "1.3.8",
       "bom-ref": "kleiderspendenportal@0.1.0|ini@1.3.8",
@@ -8095,6 +8772,242 @@
     },
     {
       "type": "library",
+      "name": "istanbul-lib-coverage",
+      "version": "3.2.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|istanbul-lib-coverage@3.2.2",
+      "author": "Krishnan Anantheswaran",
+      "description": "Data library for istanbul coverage objects",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/istanbul-lib-coverage@3.2.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/istanbul-lib-coverage/-/istanbul-lib-coverage-3.2.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "3bc769b05fabd1657ff0c35129f9e6aed09686e2a3c6bab6c3e8e9cc12f95192938b62de5569d63a6591c4595eb0938d99cfb02c01af29064439a9e4a342c54e"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/istanbuljs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+ssh://git@github.com/istanbuljs/istanbuljs.git#packages/istanbul-lib-coverage",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://istanbul.js.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=8"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/istanbul-lib-coverage"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "istanbul-lib-report",
+      "version": "3.0.1",
+      "bom-ref": "kleiderspendenportal@0.1.0|istanbul-lib-report@3.0.1",
+      "author": "Krishnan Anantheswaran",
+      "description": "Base reporting library for istanbul",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/istanbul-lib-report@3.0.1",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/istanbul-lib-report/-/istanbul-lib-report-3.0.1.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1827c4d66b6c1c63842c253c7bf67b616ce99b26ebc7ff9d4937cbaef63ca9199a63acd74ca5a7e964088da005c34ebd89c9ba19530d920bb437323888f65437"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/istanbuljs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+ssh://git@github.com/istanbuljs/istanbuljs.git#packages/istanbul-lib-report",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://istanbul.js.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=10"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/istanbul-lib-report"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "istanbul-lib-source-maps",
+      "version": "5.0.6",
+      "bom-ref": "kleiderspendenportal@0.1.0|istanbul-lib-source-maps@5.0.6",
+      "author": "Krishnan Anantheswaran",
+      "description": "Source maps support for istanbul",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/istanbul-lib-source-maps@5.0.6",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/istanbul-lib-source-maps/-/istanbul-lib-source-maps-5.0.6.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "ca0d9df849b82a2cd90b99e25a141a2289a07f95a52f8bce3a3679c460a617c4a73c4fe60d659782f444c5d7290a087d94b4516b5fdf498a76ca699b275a48f8"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/istanbuljs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+ssh://git@github.com/istanbuljs/istanbuljs.git#packages/istanbul-lib-source-maps",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://istanbul.js.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=10"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/istanbul-lib-source-maps"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "istanbul-reports",
+      "version": "3.2.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|istanbul-reports@3.2.0",
+      "author": "Krishnan Anantheswaran",
+      "description": "istanbul reports",
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/istanbul-reports@3.2.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/istanbul-reports/-/istanbul-reports-3.2.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "1c6616592fde86a4d5df1375d22db7b643e4a47e3a30b08830534269a28d6af0174c5d5192ac5ac043ed9e39c667a5ca4889c12a488e03904a4be699898dc0bc"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/istanbuljs/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+ssh://git@github.com/istanbuljs/istanbuljs.git#packages/istanbul-reports",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\" and \"repository.directory\""
+        },
+        {
+          "url": "https://istanbul.js.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=8"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/istanbul-reports"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "jackspeak",
       "version": "3.4.3",
       "bom-ref": "kleiderspendenportal@0.1.0|jackspeak@3.4.3",
@@ -8151,8 +9064,8 @@
     {
       "type": "library",
       "name": "js-beautify",
-      "version": "1.15.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|js-beautify@1.15.4",
+      "version": "1.14.9",
+      "bom-ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9",
       "author": "Einar Lielmanis",
       "description": "beautifier.io for node",
       "licenses": [
@@ -8163,26 +9076,26 @@
           }
         }
       ],
-      "purl": "pkg:npm/js-beautify@1.15.4",
+      "purl": "pkg:npm/js-beautify@1.14.9",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/js-beautify/-/js-beautify-1.15.4.tgz",
+          "url": "https://registry.npmjs.org/js-beautify/-/js-beautify-1.14.9.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "f7f29779950a289c2a09751d071149def3e1e3aece09c912066603c122bf12d574f742be88c27bcf1d92dc72d50c858541da8c22c6566e768689b6b5f1a5a168"
+              "content": "72833bc6ad6cc8b70ccae546c93a31723d809738640e399f9252fcaf426027b03beb0c86329275a00df99abe003dd60d3bfa3fe1863c1f9e0d40827384c6e106"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
         },
         {
-          "url": "https://github.com/beautifier/js-beautify/issues",
+          "url": "https://github.com/beautify-web/js-beautify/issues",
           "type": "issue-tracker",
           "comment": "as detected from PackageJson property \"bugs.url\""
         },
         {
-          "url": "git://github.com/beautifier/js-beautify.git",
+          "url": "git://github.com/beautify-web/js-beautify.git",
           "type": "vcs",
           "comment": "as detected from PackageJson property \"repository.url\""
         },
@@ -8195,7 +9108,7 @@
       "properties": [
         {
           "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=14"
+          "value": ">=12"
         },
         {
           "name": "cdx:npm:package:development",
@@ -8205,72 +9118,188 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/js-beautify"
         }
-      ]
-    },
-    {
-      "type": "library",
-      "name": "js-cookie",
-      "version": "3.0.5",
-      "bom-ref": "kleiderspendenportal@0.1.0|js-cookie@3.0.5",
-      "author": "Klaus Hartl",
-      "description": "A simple, lightweight JavaScript API for handling cookies",
-      "licenses": [
-        {
-          "license": {
-            "id": "MIT",
-            "acknowledgement": "declared"
-          }
-        }
       ],
-      "purl": "pkg:npm/js-cookie@3.0.5",
-      "externalReferences": [
+      "components": [
         {
-          "url": "https://registry.npmjs.org/js-cookie/-/js-cookie-3.0.5.tgz",
-          "type": "distribution",
-          "hashes": [
+          "type": "library",
+          "name": "brace-expansion",
+          "version": "2.1.8",
+          "bom-ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|brace-expansion@2.1.8",
+          "author": "Julian Gruber",
+          "description": "Brace expansion as known from sh/bash",
+          "licenses": [
             {
-              "alg": "SHA-512",
-              "content": "70488910012821b59f09960a5a157016ebcf5f58044d160fc3a2e56932a8c43decd80917ce40a39e9ea1d15efba33caa8f48da92d789e18a83253f37d3e9551b"
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
             }
           ],
-          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+          "purl": "pkg:npm/brace-expansion@2.1.8",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-2.1.8.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "067943cc3610a29953b194af3e2f3a08dce66dc6f4ed7f2e7d1f1f935ce2bda8842655c9922ab5310c830959a559cb166e3e9a597a879ebc307af6eb9bf49a8a"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/juliangruber/brace-expansion/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git://github.com/juliangruber/brace-expansion.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/juliangruber/brace-expansion",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/js-beautify/node_modules/brace-expansion"
+            }
+          ]
         },
         {
-          "url": "https://github.com/js-cookie/js-cookie/issues",
-          "type": "issue-tracker",
-          "comment": "as detected from PackageJson property \"bugs.url\""
+          "type": "library",
+          "name": "glob",
+          "version": "8.1.0",
+          "bom-ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|glob@8.1.0",
+          "author": "Isaac Z. Schlueter",
+          "description": "a little globber",
+          "licenses": [
+            {
+              "license": {
+                "id": "ISC",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/glob@8.1.0",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/glob/-/glob-8.1.0.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "afc869123890118945d9053475fddd4be9f1c5222b797412d6a461309334439343751dfce82ee36fb1f0c2877c1608ae7b1fa4d0616381fb75f32bf19b95e809"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/isaacs/node-glob/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git://github.com/isaacs/node-glob.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/isaacs/node-glob#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=12"
+            },
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/js-beautify/node_modules/glob"
+            }
+          ]
         },
         {
-          "url": "git://github.com/js-cookie/js-cookie.git",
-          "type": "vcs",
-          "comment": "as detected from PackageJson property \"repository.url\""
-        },
-        {
-          "url": "https://github.com/js-cookie/js-cookie#readme",
-          "type": "website",
-          "comment": "as detected from PackageJson property \"homepage\""
-        }
-      ],
-      "properties": [
-        {
-          "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=14"
-        },
-        {
-          "name": "cdx:npm:package:development",
-          "value": "true"
-        },
-        {
-          "name": "cdx:npm:package:path",
-          "value": "node_modules/js-cookie"
+          "type": "library",
+          "name": "minimatch",
+          "version": "5.1.9",
+          "bom-ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|minimatch@5.1.9",
+          "author": "Isaac Z. Schlueter",
+          "description": "a glob matcher in javascript",
+          "licenses": [
+            {
+              "license": {
+                "id": "ISC",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/minimatch@5.1.9",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/minimatch/-/minimatch-5.1.9.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "ee8d70100d91c8c3fb22eec635b6bdbdcd11596180089382641257d862568a9d22915fb070eb2056e63db84f023e2c908641854a586e4a464f6af37bbb573617"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/isaacs/minimatch/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git://github.com/isaacs/minimatch.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/isaacs/minimatch#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": ">=10"
+            },
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/js-beautify/node_modules/minimatch"
+            }
+          ]
         }
       ]
     },
     {
       "type": "library",
       "name": "js-tokens",
-      "version": "9.0.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|js-tokens@9.0.1",
+      "version": "10.0.3",
+      "bom-ref": "kleiderspendenportal@0.1.0|js-tokens@10.0.3",
       "author": "Simon Lydell",
       "description": "Tiny JavaScript tokenizer.",
       "licenses": [
@@ -8281,15 +9310,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/js-tokens@9.0.1",
+      "purl": "pkg:npm/js-tokens@10.0.3",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/js-tokens/-/js-tokens-9.0.1.tgz",
+          "url": "https://registry.npmjs.org/js-tokens/-/js-tokens-10.0.3.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "9b16bd13d21314eb746da9f78fa2f93298f07a01b3ea505098cd4826459e05919c331b68e74f9e59d8c2ff9db10db4b6bf2d24eef20c2b415edb07cbf4e412a5"
+              "content": "867c42e09a85185bf55712bf4796fb8fed08aebc1095a1a4324fd00dee85b77279f3fe443ebb0832ebe3c28c46c2d7a61bdf08287d17b601359c13b17c89a080"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -8324,8 +9353,8 @@
     {
       "type": "library",
       "name": "js-yaml",
-      "version": "4.1.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|js-yaml@4.1.1",
+      "version": "4.3.3",
+      "bom-ref": "kleiderspendenportal@0.1.0|js-yaml@4.3.3",
       "author": "Vladimir Zapparov",
       "description": "YAML 1.2 parser and serializer",
       "licenses": [
@@ -8336,15 +9365,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/js-yaml@4.1.1",
+      "purl": "pkg:npm/js-yaml@4.3.3",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.1.1.tgz",
+          "url": "https://registry.npmjs.org/js-yaml/-/js-yaml-4.3.3.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a90293e334315e5f252f006d1cc5b06937067c5399be23897addcecbfc661a4da0647ebbec224cf44bed7dd4a48167004d9863ff9e49674ae6cb79b2093e65b0"
+              "content": "05af2a0ac357c6f7e7189c84c5bab0b2d9f9205c2af170b61e4cd69896acb6d0f2d01fb00cf859e827f0712a5251c8230a189cf1504f406d32ba6161a1f4f4ad"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -9051,6 +10080,119 @@
     },
     {
       "type": "library",
+      "name": "magicast",
+      "version": "0.3.5",
+      "bom-ref": "kleiderspendenportal@0.1.0|magicast@0.3.5",
+      "description": "Modify a JS/TS file and write back magically just like JSON!",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/magicast@0.3.5",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/magicast/-/magicast-0.3.5.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "2f45a1b6d0e5fb604eb326ef10e2caedf5b7500d0e434210d9de99976c7f6babd546cddb018d0408e4871de2f98c3f926cea4e094122d32d43807127f509f501"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/unjs/magicast/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/unjs/magicast.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/unjs/magicast#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/magicast"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "make-dir",
+      "version": "4.0.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|make-dir@4.0.0",
+      "author": "Sindre Sorhus",
+      "description": "Make a directory and its parents if needed - Think `mkdir -p`",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/make-dir@4.0.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/make-dir/-/make-dir-4.0.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "8577544d960854eb75131fff8c0422fb04d9669529c018ffd10b0ecea7a06f7ac630c78989212ee712c79d87c1ad1578447dbe38248e3bde48b3fef1d562786f"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/sindresorhus/make-dir/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/sindresorhus/make-dir.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/sindresorhus/make-dir#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=10"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/make-dir"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "minimatch",
       "version": "3.1.5",
       "bom-ref": "kleiderspendenportal@0.1.0|minimatch@3.1.5",
@@ -9224,8 +10366,8 @@
     {
       "type": "library",
       "name": "nanoid",
-      "version": "3.3.11",
-      "bom-ref": "kleiderspendenportal@0.1.0|nanoid@3.3.11",
+      "version": "3.3.20",
+      "bom-ref": "kleiderspendenportal@0.1.0|nanoid@3.3.20",
       "author": "Andrey Sitnik",
       "description": "A tiny (116 bytes), secure URL-friendly unique string ID generator",
       "licenses": [
@@ -9236,15 +10378,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/nanoid@3.3.11",
+      "purl": "pkg:npm/nanoid@3.3.20",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.11.tgz",
+          "url": "https://registry.npmjs.org/nanoid/-/nanoid-3.3.20.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "37c4a97cf527529d5b2be3cc616f2a496765f54fb0c0d588e102b13980f2f4902ba3758c5fba7639e55117dbfedf8ee99da90d7af3e688784d999d876c503beb"
+              "content": "b8a760d86dc63422909fd6f260ea716c6aab4f67c63b9291b7927ff1bde9a24f2b4faab119617a871332262118b407fe155c98b83f6145a0ea5f9b8f15827865"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -9334,8 +10476,8 @@
     {
       "type": "library",
       "name": "nopt",
-      "version": "7.2.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|nopt@7.2.1",
+      "version": "6.0.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|nopt@6.0.0",
       "author": "GitHub Inc.",
       "description": "Option parsing for Node, supporting types, shorthands, etc. Used by npm.",
       "licenses": [
@@ -9346,15 +10488,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/nopt@7.2.1",
+      "purl": "pkg:npm/nopt@6.0.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/nopt/-/nopt-7.2.1.tgz",
+          "url": "https://registry.npmjs.org/nopt/-/nopt-6.0.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "b5a336e158a28a64ff5e7b716cfc89433086fa9e0428ea600f79b11705b7f261a3554adf11140e798e040c78dd9e9b6db5f1ee1d05c5c7e9533f4f10fa62daff"
+              "content": "6702e96d381d86e6549d9ce377b9dbd5957ee03a220bafec7e254aa24ef6ca6ff84e57fe0c57651d8993d893e670d35657a3e2dd20dfd644fe038afd453b93f6"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -9378,7 +10520,7 @@
       "properties": [
         {
           "name": "cdx:npm:package:constraint:engine:node",
-          "value": "^14.17.0 || ^16.13.0 || >=18.0.0"
+          "value": "^12.13.0 || ^14.15.0 || >=16.0.0"
         },
         {
           "name": "cdx:npm:package:development",
@@ -9504,6 +10646,61 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/nwsapi"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "once",
+      "version": "1.4.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|once@1.4.0",
+      "author": "Isaac Z. Schlueter",
+      "description": "Run a function exactly one time",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/once@1.4.0",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/once/-/once-1.4.0.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "94d689808fb643951140191c7042874d038f697754c67659125413658d0c15402e684a9ed44f8dcaf81dcff688c8d8ba67d3333b976fd47f27e7cfc610ba77fb"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/isaacs/once/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git://github.com/isaacs/once.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/isaacs/once#readme",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/once"
         }
       ]
     },
@@ -10258,8 +11455,8 @@
     {
       "type": "library",
       "name": "picomatch",
-      "version": "4.0.3",
-      "bom-ref": "kleiderspendenportal@0.1.0|picomatch@4.0.3",
+      "version": "4.0.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|picomatch@4.0.7",
       "author": "Jon Schlinkert",
       "description": "Blazing fast and accurate glob matcher written in JavaScript, with no dependencies and full support for standard and extended Bash glob features, including braces, extglobs, POSIX brackets, and regular expressions.",
       "licenses": [
@@ -10270,15 +11467,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/picomatch@4.0.3",
+      "purl": "pkg:npm/picomatch@4.0.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.3.tgz",
+          "url": "https://registry.npmjs.org/picomatch/-/picomatch-4.0.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "e604e680463fb2a2ba8055cb22c40d1f5f6559be1e6cf0cb03849d2cfeddb169085c75a51baea83ee56f5d21853e9a58673f190d9ab475862b6c77c109551bd5"
+              "content": "a9c26ef3c436216a89b030f9dbd24a31dc069bf76f2275b81ef427470887f49b62849bf318eb1c0ed1c4df1d6904a794393cac43c91598b9c9da426eef285c18"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -10317,8 +11514,9 @@
     {
       "type": "library",
       "name": "postcss-selector-parser",
-      "version": "7.1.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|postcss-selector-parser@7.1.1",
+      "version": "7.2.1",
+      "bom-ref": "kleiderspendenportal@0.1.0|postcss-selector-parser@7.2.1",
+      "description": "Selector parser with built in methods for working with selector strings.",
       "licenses": [
         {
           "license": {
@@ -10327,15 +11525,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/postcss-selector-parser@7.1.1",
+      "purl": "pkg:npm/postcss-selector-parser@7.2.1",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.1.1.tgz",
+          "url": "https://registry.npmjs.org/postcss-selector-parser/-/postcss-selector-parser-7.2.1.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "a2b46cb98a49570f0b740c2aa8bca4063f5e712e7f7111e5239fa7bd3a3c2dc08a9b30e6a953915ed388604110b8bf43e01c6d035966e62b00ab34190a843a12"
+              "content": "1b0c653204d35f02289be79b0bb6a7de4e916890f09254504277e25ec2cf1a272ef05615fe4ffed7ff58636394dbeafddfc1f6b785f44c3c6889ff873f6ae3cd"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -10374,8 +11572,8 @@
     {
       "type": "library",
       "name": "postcss",
-      "version": "8.5.6",
-      "bom-ref": "kleiderspendenportal@0.1.0|postcss@8.5.6",
+      "version": "8.5.35",
+      "bom-ref": "kleiderspendenportal@0.1.0|postcss@8.5.35",
       "author": "Andrey Sitnik",
       "description": "Tool for transforming styles with JS plugins",
       "licenses": [
@@ -10386,15 +11584,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/postcss@8.5.6",
+      "purl": "pkg:npm/postcss@8.5.35",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.6.tgz",
+          "url": "https://registry.npmjs.org/postcss/-/postcss-8.5.35.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "dd86e2d6d02ec003fdb34af5510d89e27e58d06d396c99295083b4fdb23d321c260fbd12e5a4d66d7181c311eb7a54fe5ccd64e9d334a64f92c0d9294d137b3e"
+              "content": "05c3b60084eb99c2cc4fd13a78f31e3c5d9bf3320eddb0d0af07288e7099167709d15e5c7484d2d3d4ce493ee68f5c26fe508230f9b0918517de4639cdd2e27c"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -10952,8 +12150,8 @@
     {
       "type": "library",
       "name": "semver",
-      "version": "7.7.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|semver@7.7.4",
+      "version": "7.8.6",
+      "bom-ref": "kleiderspendenportal@0.1.0|semver@7.8.6",
       "author": "GitHub Inc.",
       "description": "The semantic version parser used by npm.",
       "licenses": [
@@ -10964,15 +12162,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/semver@7.7.4",
+      "purl": "pkg:npm/semver@7.8.6",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/semver/-/semver-7.7.4.tgz",
+          "url": "https://registry.npmjs.org/semver/-/semver-7.8.6.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "bc5282d8812d427561a53efc875629f30cf0adff0233e33328c1c62597c1b738593727111675ec1e4e84e53c4892432c80d4bb99d5f700607bc7640cd9d8b894"
+              "content": "f65a52494e0c972de6aedaeec0bb3578b2bafa0cdbcea78117044d8c88c4fbd2ee0e959d61cb6b4254377a3d489608bb8249e9b134673e82cff03a421ea1c827"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -11243,8 +12441,8 @@
     {
       "type": "library",
       "name": "source-map-js",
-      "version": "1.2.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|source-map-js@1.2.1",
+      "version": "1.3.0",
+      "bom-ref": "kleiderspendenportal@0.1.0|source-map-js@1.3.0",
       "author": "Valentin 7rulnik Semirulnik",
       "description": "Generates and consumes source maps",
       "licenses": [
@@ -11255,15 +12453,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/source-map-js@1.2.1",
+      "purl": "pkg:npm/source-map-js@1.3.0",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.2.1.tgz",
+          "url": "https://registry.npmjs.org/source-map-js/-/source-map-js-1.3.0.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "51758c2a12cec1529bef6f0852d40f5f17d853ebac7726ed52b2bff2e184f0240cbeb84ea70bf30c1c23d108522fb31073bbc8b084811bc550f3e203431a5f40"
+              "content": "a5d5157c859c2b490280af37d626ea9190dc2fb23dce58e33aed134059c0f9f890eb2d4262a601ed19133871cee39146320e4ffccbe4ffee13a10ee001800be5"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -11287,7 +12485,7 @@
       "properties": [
         {
           "name": "cdx:npm:package:constraint:engine:node",
-          "value": ">=0.10.0"
+          "value": ">=6.0.0"
         },
         {
           "name": "cdx:npm:package:path",
@@ -11988,6 +13186,63 @@
           "name": "cdx:npm:package:path",
           "value": "node_modules/strip-literal"
         }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "js-tokens",
+          "version": "9.0.1",
+          "bom-ref": "kleiderspendenportal@0.1.0|strip-literal@3.1.0|js-tokens@9.0.1",
+          "author": "Simon Lydell",
+          "description": "Tiny JavaScript tokenizer.",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/js-tokens@9.0.1",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/js-tokens/-/js-tokens-9.0.1.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "9b16bd13d21314eb746da9f78fa2f93298f07a01b3ea505098cd4826459e05919c331b68e74f9e59d8c2ff9db10db4b6bf2d24eef20c2b415edb07cbf4e412a5"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/lydell/js-tokens/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git+https://github.com/lydell/js-tokens.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/lydell/js-tokens#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/strip-literal/node_modules/js-tokens"
+            }
+          ]
+        }
       ]
     },
     {
@@ -12101,6 +13356,242 @@
         {
           "name": "cdx:npm:package:path",
           "value": "node_modules/symbol-tree"
+        }
+      ]
+    },
+    {
+      "type": "library",
+      "name": "test-exclude",
+      "version": "7.0.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2",
+      "author": "Ben Coe",
+      "description": "test for inclusion or exclusion of paths using globs",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/test-exclude@7.0.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/test-exclude/-/test-exclude-7.0.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "bbd13a03e64361da7b6b85a76ab9173d93b1f08973e3afa46f2ea9d7267ccec193cfd8186ba1484bb963da87b3ccd2a6b5dcb224d3669970e9a606b9181ee44b"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/istanbuljs/test-exclude/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/istanbuljs/test-exclude.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://istanbul.js.org/",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:constraint:engine:node",
+          "value": ">=18"
+        },
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/test-exclude"
+        }
+      ],
+      "components": [
+        {
+          "type": "library",
+          "name": "balanced-match",
+          "version": "4.0.4",
+          "bom-ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|balanced-match@4.0.4",
+          "description": "Match balanced character pairs, like \"{\" and \"}\"",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/balanced-match@4.0.4",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "04bae011c453c17da8ea01b118e08dc8cbc64a9df96287ee633c3d87520c4d198aaadb40659554ebb6dd6fd3ebdaf50703cfa3de2dad25f8cee82ebee26c864c"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/juliangruber/balanced-match/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git://github.com/juliangruber/balanced-match.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/juliangruber/balanced-match#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": "18 || 20 || >=22"
+            },
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/test-exclude/node_modules/balanced-match"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "brace-expansion",
+          "version": "5.1.6",
+          "bom-ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|brace-expansion@5.1.6",
+          "description": "Brace expansion as known from sh/bash",
+          "licenses": [
+            {
+              "license": {
+                "id": "MIT",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/brace-expansion@5.1.6",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "e6510543e974c9cc329d191cedff429f2df63dedad981bc4d86eeab655d1f9b168dbbd23f4dd2fe69503b89403cdbcc53f05631048a3b3bd0531e027bf86ec4b"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/juliangruber/brace-expansion/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git+https://github.com/juliangruber/brace-expansion.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/juliangruber/brace-expansion#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": "20 || >=22"
+            },
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/test-exclude/node_modules/brace-expansion"
+            }
+          ]
+        },
+        {
+          "type": "library",
+          "name": "minimatch",
+          "version": "10.2.6",
+          "bom-ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|minimatch@10.2.6",
+          "author": "Isaac Z. Schlueter",
+          "description": "a glob matcher in javascript",
+          "licenses": [
+            {
+              "license": {
+                "id": "BlueOak-1.0.0",
+                "acknowledgement": "declared"
+              }
+            }
+          ],
+          "purl": "pkg:npm/minimatch@10.2.6",
+          "externalReferences": [
+            {
+              "url": "https://registry.npmjs.org/minimatch/-/minimatch-10.2.6.tgz",
+              "type": "distribution",
+              "hashes": [
+                {
+                  "alg": "SHA-512",
+                  "content": "be92d012cf952c2af59d4d015d2d3b99a628170943007d209e042ebadb71230bad0c510c1ead9b957fbcbe98310dd2b72753f08c22627a9efb3a2b536782e5d4"
+                }
+              ],
+              "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+            },
+            {
+              "url": "https://github.com/isaacs/minimatch/issues",
+              "type": "issue-tracker",
+              "comment": "as detected from PackageJson property \"bugs.url\""
+            },
+            {
+              "url": "git+ssh://git@github.com/isaacs/minimatch.git",
+              "type": "vcs",
+              "comment": "as detected from PackageJson property \"repository.url\""
+            },
+            {
+              "url": "https://github.com/isaacs/minimatch#readme",
+              "type": "website",
+              "comment": "as detected from PackageJson property \"homepage\""
+            }
+          ],
+          "properties": [
+            {
+              "name": "cdx:npm:package:constraint:engine:node",
+              "value": "18 || 20 || >=22"
+            },
+            {
+              "name": "cdx:npm:package:development",
+              "value": "true"
+            },
+            {
+              "name": "cdx:npm:package:path",
+              "value": "node_modules/test-exclude/node_modules/minimatch"
+            }
+          ]
         }
       ]
     },
@@ -12390,8 +13881,8 @@
     {
       "type": "library",
       "name": "tinyspy",
-      "version": "4.0.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|tinyspy@4.0.4",
+      "version": "4.0.6",
+      "bom-ref": "kleiderspendenportal@0.1.0|tinyspy@4.0.6",
       "description": "A minimal fork of nanospy, with more features",
       "licenses": [
         {
@@ -12401,15 +13892,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/tinyspy@4.0.4",
+      "purl": "pkg:npm/tinyspy@4.0.6",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/tinyspy/-/tinyspy-4.0.4.tgz",
+          "url": "https://registry.npmjs.org/tinyspy/-/tinyspy-4.0.6.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "6b397eb74cfba70ff3f79f06cbdb2f393bb3a8893ac6af8d4a1789ce7e4c316b564c5cb021a720db0525cca146b6dddcb61c74af64b130ad32cc9391d08112ed"
+              "content": "bbc2accd7bc67d4ebc855719a511ca1b6f13d24accbafd86e670e188768c2de9ff808b8512020985a26e3baf6a8e75e0e69692adb3cc15fc776eb36e37c7954a"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -12904,8 +14395,8 @@
     {
       "type": "library",
       "name": "vite",
-      "version": "7.3.1",
-      "bom-ref": "kleiderspendenportal@0.1.0|vite@7.3.1",
+      "version": "7.3.8",
+      "bom-ref": "kleiderspendenportal@0.1.0|vite@7.3.8",
       "author": "Evan You",
       "description": "Native-ESM powered web dev build tool",
       "licenses": [
@@ -12916,15 +14407,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/vite@7.3.1",
+      "purl": "pkg:npm/vite@7.3.8",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/vite/-/vite-7.3.1.tgz",
+          "url": "https://registry.npmjs.org/vite/-/vite-7.3.8.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "c3e37b1e27e97378118d9eb7bd8057039e9dbef46535645ccd376608105af82a2d53300f7f96fb60c74c47ff024287981392d7dd6e308fa4584e0a279b56fd0c"
+              "content": "ded4e2efc3002a1564f61f986555cc43c3ce9a7789b84f7b4143c05ad260847ce11fb040ca2a90382d8a661d4358eb2efd4481d9c4578739cf07269a6ef6177f"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -12963,8 +14454,8 @@
     {
       "type": "library",
       "name": "vitest",
-      "version": "3.2.4",
-      "bom-ref": "kleiderspendenportal@0.1.0|vitest@3.2.4",
+      "version": "3.2.7",
+      "bom-ref": "kleiderspendenportal@0.1.0|vitest@3.2.7",
       "author": "Anthony Fu",
       "description": "Next generation testing framework powered by Vite",
       "licenses": [
@@ -12975,15 +14466,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/vitest@3.2.4",
+      "purl": "pkg:npm/vitest@3.2.7",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/vitest/-/vitest-3.2.4.tgz",
+          "url": "https://registry.npmjs.org/vitest/-/vitest-3.2.7.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "2d408fe5ebf7194443cac4d688fe3bc11454a4b28c39f3e1fb2293c779152048aee4a38c7aace99d836c2b23a856b50b8af47cb4b724b38fa581adf75a19fdd0"
+              "content": "2abc4827ad8577cf607f2b11e16a2d960640062cf676a14f82a1b35fbb3e0b0b2a2c5a26447efbefb65cace0faf9654087b9213d03f8d40f8129ba5c245add12"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -13184,8 +14675,8 @@
     {
       "type": "library",
       "name": "vue",
-      "version": "3.5.29",
-      "bom-ref": "kleiderspendenportal@0.1.0|vue@3.5.29",
+      "version": "3.5.48",
+      "bom-ref": "kleiderspendenportal@0.1.0|vue@3.5.48",
       "author": "Evan You",
       "description": "The progressive JavaScript framework for building modern web UI.",
       "licenses": [
@@ -13196,15 +14687,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/vue@3.5.29",
+      "purl": "pkg:npm/vue@3.5.48",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/vue/-/vue-3.5.29.tgz",
+          "url": "https://registry.npmjs.org/vue/-/vue-3.5.48.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "059a8de197ba9834153409e2d081de309e66c2bf15009dcc402f459a9ad185c05810dc3ec0e0008d18fc8df98de852e5d23f7a3976d1f828d686602633e4069c"
+              "content": "80a64d4d13795e78d466c0b1ccff059893e1d828dec908628309e6085ba09dad03ad784f166e8c409bead9505a139b0571aae02134ce929131761517ce7e9239"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -13220,7 +14711,7 @@
           "comment": "as detected from PackageJson property \"repository.url\""
         },
         {
-          "url": "https://github.com/vuejs/core/tree/main/packages/vue#readme",
+          "url": "https://vuejs.org/",
           "type": "website",
           "comment": "as detected from PackageJson property \"homepage\""
         }
@@ -14179,9 +15670,64 @@
     },
     {
       "type": "library",
+      "name": "wrappy",
+      "version": "1.0.2",
+      "bom-ref": "kleiderspendenportal@0.1.0|wrappy@1.0.2",
+      "author": "Isaac Z. Schlueter",
+      "description": "Callback wrapping utility",
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC",
+            "acknowledgement": "declared"
+          }
+        }
+      ],
+      "purl": "pkg:npm/wrappy@1.0.2",
+      "externalReferences": [
+        {
+          "url": "https://registry.npmjs.org/wrappy/-/wrappy-1.0.2.tgz",
+          "type": "distribution",
+          "hashes": [
+            {
+              "alg": "SHA-512",
+              "content": "9784a9fc346c7a8afdc0be84bd5dbe4ee427eb774c90f8d9feca7d5e48214c46d5f4a94f4b5c54b19deeeff2103b8c31b5c141e1b82940f45c477402bdeccf71"
+            }
+          ],
+          "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
+        },
+        {
+          "url": "https://github.com/npm/wrappy/issues",
+          "type": "issue-tracker",
+          "comment": "as detected from PackageJson property \"bugs.url\""
+        },
+        {
+          "url": "git+https://github.com/npm/wrappy.git",
+          "type": "vcs",
+          "comment": "as detected from PackageJson property \"repository.url\""
+        },
+        {
+          "url": "https://github.com/npm/wrappy",
+          "type": "website",
+          "comment": "as detected from PackageJson property \"homepage\""
+        }
+      ],
+      "properties": [
+        {
+          "name": "cdx:npm:package:development",
+          "value": "true"
+        },
+        {
+          "name": "cdx:npm:package:path",
+          "value": "node_modules/wrappy"
+        }
+      ]
+    },
+    {
+      "type": "library",
       "name": "ws",
-      "version": "8.19.0",
-      "bom-ref": "kleiderspendenportal@0.1.0|ws@8.19.0",
+      "version": "8.23.4",
+      "bom-ref": "kleiderspendenportal@0.1.0|ws@8.23.4",
       "author": "Einar Otto Stangvik",
       "description": "Simple to use, blazing fast and thoroughly tested websocket client and server for Node.js",
       "licenses": [
@@ -14192,15 +15738,15 @@
           }
         }
       ],
-      "purl": "pkg:npm/ws@8.19.0",
+      "purl": "pkg:npm/ws@8.23.4",
       "externalReferences": [
         {
-          "url": "https://registry.npmjs.org/ws/-/ws-8.19.0.tgz",
+          "url": "https://registry.npmjs.org/ws/-/ws-8.23.4.tgz",
           "type": "distribution",
           "hashes": [
             {
               "alg": "SHA-512",
-              "content": "6e5013da68ce1088b4673aee25f2216f79e9b3be0f4564c2cf5223825584129425e574bf50d6a66babb6feb8c59030e8baaaf82faeebcbed5a18800b5625a30e"
+              "content": "7c2bc15bde74b023d0771b7d867c4cbc135f12ea155feca85f8ec07c557596b3641f65156b9d5e93d338e0c6cd62a27cc8be9a901dc935dcd26068de0efdc333"
             }
           ],
           "comment": "as detected from npm-ls property \"resolved\" and property \"integrity\""
@@ -14416,6 +15962,7 @@
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@eslint/js@9.39.3",
         "kleiderspendenportal@0.1.0|@vitejs/plugin-vue@6.0.4",
+        "kleiderspendenportal@0.1.0|@vitest/coverage-v8@3.2.7",
         "kleiderspendenportal@0.1.0|@vue/test-utils@2.4.6",
         "kleiderspendenportal@0.1.0|bootstrap@5.3.8",
         "kleiderspendenportal@0.1.0|eslint-config-prettier@10.1.8",
@@ -14424,10 +15971,17 @@
         "kleiderspendenportal@0.1.0|globals@16.5.0",
         "kleiderspendenportal@0.1.0|jsdom@26.1.0",
         "kleiderspendenportal@0.1.0|prettier@3.8.1",
-        "kleiderspendenportal@0.1.0|vite@7.3.1",
-        "kleiderspendenportal@0.1.0|vitest@3.2.4",
+        "kleiderspendenportal@0.1.0|vite@7.3.8",
+        "kleiderspendenportal@0.1.0|vitest@3.2.7",
         "kleiderspendenportal@0.1.0|vue-router@4.6.4",
-        "kleiderspendenportal@0.1.0|vue@3.5.29"
+        "kleiderspendenportal@0.1.0|vue@3.5.48"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@ampproject/remapping@2.3.0",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@jridgewell/gen-mapping@0.3.13",
+        "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31"
       ]
     },
     {
@@ -14441,23 +15995,26 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.27.1"
+      "ref": "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.29.20"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.28.5"
+      "ref": "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.29.20"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@babel/parser@7.29.0",
+      "ref": "kleiderspendenportal@0.1.0|@babel/parser@7.29.21",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@babel/types@7.29.0"
+        "kleiderspendenportal@0.1.0|@babel/types@7.29.20"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@babel/types@7.29.0",
+      "ref": "kleiderspendenportal@0.1.0|@babel/types@7.29.20",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.27.1",
-        "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.28.5"
+        "kleiderspendenportal@0.1.0|@babel/helper-string-parser@7.29.20",
+        "kleiderspendenportal@0.1.0|@babel/helper-validator-identifier@7.29.20"
       ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@bcoe/v8-coverage@1.0.2"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@csstools/color-helpers@5.1.0"
@@ -14488,7 +16045,7 @@
       "ref": "kleiderspendenportal@0.1.0|@csstools/css-tokenizer@3.0.4"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@esbuild/linux-x64@0.27.3"
+      "ref": "kleiderspendenportal@0.1.0|@esbuild/darwin-arm64@0.28.2"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@eslint-community/eslint-utils@4.9.1",
@@ -14532,7 +16089,7 @@
         "kleiderspendenportal@0.1.0|espree@10.4.0",
         "kleiderspendenportal@0.1.0|ignore@5.3.2",
         "kleiderspendenportal@0.1.0|import-fresh@3.3.1",
-        "kleiderspendenportal@0.1.0|js-yaml@4.1.1",
+        "kleiderspendenportal@0.1.0|js-yaml@4.3.3",
         "kleiderspendenportal@0.1.0|minimatch@3.1.5",
         "kleiderspendenportal@0.1.0|strip-json-comments@3.1.1"
       ]
@@ -14554,14 +16111,21 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@humanfs/core@0.19.1"
+      "ref": "kleiderspendenportal@0.1.0|@humanfs/core@0.19.2",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@humanfs/types@0.15.0"
+      ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@humanfs/node@0.16.7",
+      "ref": "kleiderspendenportal@0.1.0|@humanfs/node@0.16.8",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@humanfs/core@0.19.1",
+        "kleiderspendenportal@0.1.0|@humanfs/core@0.19.2",
+        "kleiderspendenportal@0.1.0|@humanfs/types@0.15.0",
         "kleiderspendenportal@0.1.0|@humanwhocodes/retry@0.4.3"
       ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@humanfs/types@0.15.0"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@humanwhocodes/module-importer@1.0.1"
@@ -14581,7 +16145,27 @@
       ]
     },
     {
+      "ref": "kleiderspendenportal@0.1.0|@istanbuljs/schema@0.1.6"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@jridgewell/gen-mapping@0.3.13",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@jridgewell/sourcemap-codec@1.5.5",
+        "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@jridgewell/resolve-uri@3.1.3"
+    },
+    {
       "ref": "kleiderspendenportal@0.1.0|@jridgewell/sourcemap-codec@1.5.5"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@jridgewell/resolve-uri@3.1.3",
+        "kleiderspendenportal@0.1.0|@jridgewell/sourcemap-codec@1.5.5"
+      ]
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@one-ini/wasm@0.1.1"
@@ -14596,10 +16180,7 @@
       "ref": "kleiderspendenportal@0.1.0|@rolldown/pluginutils@1.0.0-rc.2"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-gnu@4.59.0"
-    },
-    {
-      "ref": "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-musl@4.59.0"
+      "ref": "kleiderspendenportal@0.1.0|@rollup/rollup-darwin-arm64@4.59.0"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@types/chai@5.2.3",
@@ -14621,154 +16202,173 @@
       "ref": "kleiderspendenportal@0.1.0|@vitejs/plugin-vue@6.0.4",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@rolldown/pluginutils@1.0.0-rc.2",
-        "kleiderspendenportal@0.1.0|vite@7.3.1",
-        "kleiderspendenportal@0.1.0|vue@3.5.29"
+        "kleiderspendenportal@0.1.0|vite@7.3.8",
+        "kleiderspendenportal@0.1.0|vue@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/expect@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/coverage-v8@3.2.7",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@ampproject/remapping@2.3.0",
+        "kleiderspendenportal@0.1.0|@bcoe/v8-coverage@1.0.2",
+        "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12",
+        "kleiderspendenportal@0.1.0|debug@4.4.3",
+        "kleiderspendenportal@0.1.0|istanbul-lib-coverage@3.2.2",
+        "kleiderspendenportal@0.1.0|istanbul-lib-report@3.0.1",
+        "kleiderspendenportal@0.1.0|istanbul-lib-source-maps@5.0.6",
+        "kleiderspendenportal@0.1.0|istanbul-reports@3.2.0",
+        "kleiderspendenportal@0.1.0|magic-string@0.30.21",
+        "kleiderspendenportal@0.1.0|magicast@0.3.5",
+        "kleiderspendenportal@0.1.0|std-env@3.10.0",
+        "kleiderspendenportal@0.1.0|test-exclude@7.0.2",
+        "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0",
+        "kleiderspendenportal@0.1.0|vitest@3.2.7"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|@vitest/expect@3.2.7",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@types/chai@5.2.3",
-        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.7",
         "kleiderspendenportal@0.1.0|chai@5.3.3",
         "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4|estree-walker@3.0.3",
-        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7|estree-walker@3.0.3",
+        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.7",
         "kleiderspendenportal@0.1.0|magic-string@0.30.21",
-        "kleiderspendenportal@0.1.0|vite@7.3.1"
+        "kleiderspendenportal@0.1.0|vite@7.3.8"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4|estree-walker@3.0.3",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7|estree-walker@3.0.3",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@types/estree@1.0.8"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.7",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/runner@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/runner@3.2.7",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.7",
         "kleiderspendenportal@0.1.0|pathe@2.0.3",
         "kleiderspendenportal@0.1.0|strip-literal@3.1.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.7",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.7",
         "kleiderspendenportal@0.1.0|magic-string@0.30.21",
         "kleiderspendenportal@0.1.0|pathe@2.0.3"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/spy@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/spy@3.2.7",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|tinyspy@4.0.4"
+        "kleiderspendenportal@0.1.0|tinyspy@4.0.6"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vitest/utils@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|@vitest/utils@3.2.7",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.7",
         "kleiderspendenportal@0.1.0|loupe@3.2.1",
         "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@babel/parser@7.29.0",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29",
+        "kleiderspendenportal@0.1.0|@babel/parser@7.29.21",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48",
         "kleiderspendenportal@0.1.0|entities@7.0.1",
         "kleiderspendenportal@0.1.0|estree-walker@2.0.2",
-        "kleiderspendenportal@0.1.0|source-map-js@1.2.1"
+        "kleiderspendenportal@0.1.0|source-map-js@1.3.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@babel/parser@7.29.0",
-        "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29",
+        "kleiderspendenportal@0.1.0|@babel/parser@7.29.21",
+        "kleiderspendenportal@0.1.0|@vue/compiler-core@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48",
         "kleiderspendenportal@0.1.0|estree-walker@2.0.2",
         "kleiderspendenportal@0.1.0|magic-string@0.30.21",
-        "kleiderspendenportal@0.1.0|postcss@8.5.6",
-        "kleiderspendenportal@0.1.0|source-map-js@1.2.1"
+        "kleiderspendenportal@0.1.0|postcss@8.5.35",
+        "kleiderspendenportal@0.1.0|source-map-js@1.3.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@vue/devtools-api@6.6.4"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29",
-        "kleiderspendenportal@0.1.0|csstype@3.2.3"
+        "kleiderspendenportal@0.1.0|@vue/reactivity@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/runtime-core@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48",
+        "kleiderspendenportal@0.1.0|csstype@3.2.4"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29",
-        "kleiderspendenportal@0.1.0|vue@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/compiler-ssr@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+      "ref": "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|@vue/test-utils@2.4.6",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|js-beautify@1.15.4",
+        "kleiderspendenportal@0.1.0|js-beautify@1.14.9",
         "kleiderspendenportal@0.1.0|vue-component-type-helpers@2.2.12"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|abbrev@2.0.0"
+      "ref": "kleiderspendenportal@0.1.0|abbrev@1.1.1"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|acorn-jsx@5.3.2",
@@ -14805,6 +16405,20 @@
     },
     {
       "ref": "kleiderspendenportal@0.1.0|assertion-error@2.0.1"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31",
+        "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12|estree-walker@3.0.3",
+        "kleiderspendenportal@0.1.0|js-tokens@10.0.3"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|ast-v8-to-istanbul@0.3.12|estree-walker@3.0.3",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@types/estree@1.0.8"
+      ]
     },
     {
       "ref": "kleiderspendenportal@0.1.0|balanced-match@1.0.2"
@@ -14874,15 +16488,12 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|cross-spawn@7.0.6",
+      "ref": "kleiderspendenportal@0.1.0|cross-spawn@7.1.2",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|path-key@3.1.1",
         "kleiderspendenportal@0.1.0|shebang-command@2.0.0",
         "kleiderspendenportal@0.1.0|which@2.0.2"
       ]
-    },
-    {
-      "ref": "kleiderspendenportal@0.1.0|cssesc@3.0.0"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|cssstyle@4.6.0",
@@ -14892,7 +16503,7 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|csstype@3.2.3"
+      "ref": "kleiderspendenportal@0.1.0|csstype@3.2.4"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|data-urls@5.0.0",
@@ -14920,24 +16531,24 @@
       "ref": "kleiderspendenportal@0.1.0|eastasianwidth@0.2.0"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4",
+      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@one-ini/wasm@0.1.1",
         "kleiderspendenportal@0.1.0|commander@10.0.1",
-        "kleiderspendenportal@0.1.0|editorconfig@1.0.4|minimatch@9.0.1",
-        "kleiderspendenportal@0.1.0|semver@7.7.4"
+        "kleiderspendenportal@0.1.0|editorconfig@1.0.7|minimatch@9.0.9",
+        "kleiderspendenportal@0.1.0|semver@7.8.6"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4|brace-expansion@2.0.2",
+      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7|brace-expansion@2.1.8",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|balanced-match@1.0.2"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.4|minimatch@9.0.1",
+      "ref": "kleiderspendenportal@0.1.0|editorconfig@1.0.7|minimatch@9.0.9",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|editorconfig@1.0.4|brace-expansion@2.0.2"
+        "kleiderspendenportal@0.1.0|editorconfig@1.0.7|brace-expansion@2.1.8"
       ]
     },
     {
@@ -14950,9 +16561,9 @@
       "ref": "kleiderspendenportal@0.1.0|es-module-lexer@1.7.0"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|esbuild@0.27.3",
+      "ref": "kleiderspendenportal@0.1.0|esbuild@0.28.2",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@esbuild/linux-x64@0.27.3"
+        "kleiderspendenportal@0.1.0|@esbuild/darwin-arm64@0.28.2"
       ]
     },
     {
@@ -14971,8 +16582,8 @@
         "kleiderspendenportal@0.1.0|eslint@9.39.3",
         "kleiderspendenportal@0.1.0|natural-compare@1.4.0",
         "kleiderspendenportal@0.1.0|nth-check@2.1.1",
-        "kleiderspendenportal@0.1.0|postcss-selector-parser@7.1.1",
-        "kleiderspendenportal@0.1.0|semver@7.7.4",
+        "kleiderspendenportal@0.1.0|postcss-selector-parser@7.2.1",
+        "kleiderspendenportal@0.1.0|semver@7.8.6",
         "kleiderspendenportal@0.1.0|vue-eslint-parser@10.4.0",
         "kleiderspendenportal@0.1.0|xml-name-validator@4.0.0"
       ]
@@ -14998,13 +16609,13 @@
         "kleiderspendenportal@0.1.0|@eslint/eslintrc@3.3.4",
         "kleiderspendenportal@0.1.0|@eslint/js@9.39.3",
         "kleiderspendenportal@0.1.0|@eslint/plugin-kit@0.4.1",
-        "kleiderspendenportal@0.1.0|@humanfs/node@0.16.7",
+        "kleiderspendenportal@0.1.0|@humanfs/node@0.16.8",
         "kleiderspendenportal@0.1.0|@humanwhocodes/module-importer@1.0.1",
         "kleiderspendenportal@0.1.0|@humanwhocodes/retry@0.4.3",
         "kleiderspendenportal@0.1.0|@types/estree@1.0.8",
         "kleiderspendenportal@0.1.0|ajv@6.14.0",
         "kleiderspendenportal@0.1.0|chalk@4.1.2",
-        "kleiderspendenportal@0.1.0|cross-spawn@7.0.6",
+        "kleiderspendenportal@0.1.0|cross-spawn@7.1.2",
         "kleiderspendenportal@0.1.0|debug@4.4.3",
         "kleiderspendenportal@0.1.0|escape-string-regexp@4.0.0",
         "kleiderspendenportal@0.1.0|eslint-scope@8.4.0",
@@ -15070,7 +16681,7 @@
     {
       "ref": "kleiderspendenportal@0.1.0|fdir@6.5.0",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|picomatch@4.0.3"
+        "kleiderspendenportal@0.1.0|picomatch@4.0.7"
       ]
     },
     {
@@ -15089,19 +16700,25 @@
     {
       "ref": "kleiderspendenportal@0.1.0|flat-cache@4.0.1",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|flatted@3.3.3",
+        "kleiderspendenportal@0.1.0|flatted@3.6.1",
         "kleiderspendenportal@0.1.0|keyv@4.5.4"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|flatted@3.3.3"
+      "ref": "kleiderspendenportal@0.1.0|flatted@3.6.1"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|foreground-child@3.3.1",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|cross-spawn@7.0.6",
+        "kleiderspendenportal@0.1.0|cross-spawn@7.1.2",
         "kleiderspendenportal@0.1.0|signal-exit@4.1.0"
       ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|fs.realpath@1.0.0"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|fsevents@2.3.3"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|glob-parent@6.0.2",
@@ -15113,7 +16730,7 @@
       "ref": "kleiderspendenportal@0.1.0|glob@10.5.0",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|foreground-child@3.3.1",
-        "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.8",
+        "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.9",
         "kleiderspendenportal@0.1.0|jackspeak@3.4.3",
         "kleiderspendenportal@0.1.0|minipass@7.1.3",
         "kleiderspendenportal@0.1.0|package-json-from-dist@1.0.1",
@@ -15121,18 +16738,15 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|glob@10.5.0|balanced-match@4.0.4"
-    },
-    {
-      "ref": "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@5.0.3",
+      "ref": "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@2.1.8",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|glob@10.5.0|balanced-match@4.0.4"
+        "kleiderspendenportal@0.1.0|balanced-match@1.0.2"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.8",
+      "ref": "kleiderspendenportal@0.1.0|glob@10.5.0|minimatch@9.0.9",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@5.0.3"
+        "kleiderspendenportal@0.1.0|glob@10.5.0|brace-expansion@2.1.8"
       ]
     },
     {
@@ -15146,6 +16760,9 @@
       "dependsOn": [
         "kleiderspendenportal@0.1.0|whatwg-encoding@3.1.1"
       ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|html-escaper@2.0.2"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|http-proxy-agent@7.0.2",
@@ -15181,6 +16798,16 @@
       "ref": "kleiderspendenportal@0.1.0|imurmurhash@0.1.4"
     },
     {
+      "ref": "kleiderspendenportal@0.1.0|inflight@1.0.6",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|once@1.4.0",
+        "kleiderspendenportal@0.1.0|wrappy@1.0.2"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|inherits@2.0.4"
+    },
+    {
       "ref": "kleiderspendenportal@0.1.0|ini@1.3.8"
     },
     {
@@ -15202,6 +16829,32 @@
       "ref": "kleiderspendenportal@0.1.0|isexe@2.0.0"
     },
     {
+      "ref": "kleiderspendenportal@0.1.0|istanbul-lib-coverage@3.2.2"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|istanbul-lib-report@3.0.1",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|istanbul-lib-coverage@3.2.2",
+        "kleiderspendenportal@0.1.0|make-dir@4.0.0",
+        "kleiderspendenportal@0.1.0|supports-color@7.2.0"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|istanbul-lib-source-maps@5.0.6",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@jridgewell/trace-mapping@0.3.31",
+        "kleiderspendenportal@0.1.0|debug@4.4.3",
+        "kleiderspendenportal@0.1.0|istanbul-lib-coverage@3.2.2"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|istanbul-reports@3.2.0",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|html-escaper@2.0.2",
+        "kleiderspendenportal@0.1.0|istanbul-lib-report@3.0.1"
+      ]
+    },
+    {
       "ref": "kleiderspendenportal@0.1.0|jackspeak@3.4.3",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@isaacs/cliui@8.0.2",
@@ -15209,23 +16862,41 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|js-beautify@1.15.4",
+      "ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|config-chain@1.1.13",
-        "kleiderspendenportal@0.1.0|editorconfig@1.0.4",
-        "kleiderspendenportal@0.1.0|glob@10.5.0",
-        "kleiderspendenportal@0.1.0|js-cookie@3.0.5",
-        "kleiderspendenportal@0.1.0|nopt@7.2.1"
+        "kleiderspendenportal@0.1.0|editorconfig@1.0.7",
+        "kleiderspendenportal@0.1.0|js-beautify@1.14.9|glob@8.1.0",
+        "kleiderspendenportal@0.1.0|nopt@6.0.0"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|js-cookie@3.0.5"
+      "ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|brace-expansion@2.1.8",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|balanced-match@1.0.2"
+      ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|js-tokens@9.0.1"
+      "ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|glob@8.1.0",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|fs.realpath@1.0.0",
+        "kleiderspendenportal@0.1.0|inflight@1.0.6",
+        "kleiderspendenportal@0.1.0|inherits@2.0.4",
+        "kleiderspendenportal@0.1.0|js-beautify@1.14.9|minimatch@5.1.9",
+        "kleiderspendenportal@0.1.0|once@1.4.0"
+      ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|js-yaml@4.1.1",
+      "ref": "kleiderspendenportal@0.1.0|js-beautify@1.14.9|minimatch@5.1.9",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|js-beautify@1.14.9|brace-expansion@2.1.8"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|js-tokens@10.0.3"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|js-yaml@4.3.3",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|argparse@2.0.1"
       ]
@@ -15252,7 +16923,7 @@
         "kleiderspendenportal@0.1.0|whatwg-encoding@3.1.1",
         "kleiderspendenportal@0.1.0|whatwg-mimetype@4.0.0",
         "kleiderspendenportal@0.1.0|whatwg-url@14.2.0",
-        "kleiderspendenportal@0.1.0|ws@8.19.0"
+        "kleiderspendenportal@0.1.0|ws@8.23.4"
       ]
     },
     {
@@ -15302,6 +16973,20 @@
       ]
     },
     {
+      "ref": "kleiderspendenportal@0.1.0|magicast@0.3.5",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@babel/parser@7.29.21",
+        "kleiderspendenportal@0.1.0|@babel/types@7.29.20",
+        "kleiderspendenportal@0.1.0|source-map-js@1.3.0"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|make-dir@4.0.0",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|semver@7.8.6"
+      ]
+    },
+    {
       "ref": "kleiderspendenportal@0.1.0|minimatch@3.1.5",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|brace-expansion@1.1.12"
@@ -15314,15 +16999,15 @@
       "ref": "kleiderspendenportal@0.1.0|ms@2.1.3"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|nanoid@3.3.11"
+      "ref": "kleiderspendenportal@0.1.0|nanoid@3.3.20"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|natural-compare@1.4.0"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|nopt@7.2.1",
+      "ref": "kleiderspendenportal@0.1.0|nopt@6.0.0",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|abbrev@2.0.0"
+        "kleiderspendenportal@0.1.0|abbrev@1.1.1"
       ]
     },
     {
@@ -15333,6 +17018,12 @@
     },
     {
       "ref": "kleiderspendenportal@0.1.0|nwsapi@2.2.23"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|once@1.4.0",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|wrappy@1.0.2"
+      ]
     },
     {
       "ref": "kleiderspendenportal@0.1.0|optionator@0.9.4",
@@ -15398,21 +17089,20 @@
       "ref": "kleiderspendenportal@0.1.0|picocolors@1.1.1"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|picomatch@4.0.3"
+      "ref": "kleiderspendenportal@0.1.0|picomatch@4.0.7"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|postcss-selector-parser@7.1.1",
+      "ref": "kleiderspendenportal@0.1.0|postcss-selector-parser@7.2.1",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|cssesc@3.0.0",
         "kleiderspendenportal@0.1.0|util-deprecate@1.0.2"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|postcss@8.5.6",
+      "ref": "kleiderspendenportal@0.1.0|postcss@8.5.35",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|nanoid@3.3.11",
+        "kleiderspendenportal@0.1.0|nanoid@3.3.20",
         "kleiderspendenportal@0.1.0|picocolors@1.1.1",
-        "kleiderspendenportal@0.1.0|source-map-js@1.2.1"
+        "kleiderspendenportal@0.1.0|source-map-js@1.3.0"
       ]
     },
     {
@@ -15433,9 +17123,9 @@
     {
       "ref": "kleiderspendenportal@0.1.0|rollup@4.59.0",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-gnu@4.59.0",
-        "kleiderspendenportal@0.1.0|@rollup/rollup-linux-x64-musl@4.59.0",
-        "kleiderspendenportal@0.1.0|@types/estree@1.0.8"
+        "kleiderspendenportal@0.1.0|@rollup/rollup-darwin-arm64@4.59.0",
+        "kleiderspendenportal@0.1.0|@types/estree@1.0.8",
+        "kleiderspendenportal@0.1.0|fsevents@2.3.3"
       ]
     },
     {
@@ -15451,7 +17141,7 @@
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|semver@7.7.4"
+      "ref": "kleiderspendenportal@0.1.0|semver@7.8.6"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|shebang-command@2.0.0",
@@ -15469,7 +17159,7 @@
       "ref": "kleiderspendenportal@0.1.0|signal-exit@4.1.0"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|source-map-js@1.2.1"
+      "ref": "kleiderspendenportal@0.1.0|source-map-js@1.3.0"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|stackback@0.0.2"
@@ -15526,8 +17216,11 @@
     {
       "ref": "kleiderspendenportal@0.1.0|strip-literal@3.1.0",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|js-tokens@9.0.1"
+        "kleiderspendenportal@0.1.0|strip-literal@3.1.0|js-tokens@9.0.1"
       ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|strip-literal@3.1.0|js-tokens@9.0.1"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|supports-color@7.2.0",
@@ -15539,6 +17232,29 @@
       "ref": "kleiderspendenportal@0.1.0|symbol-tree@3.2.4"
     },
     {
+      "ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|@istanbuljs/schema@0.1.6",
+        "kleiderspendenportal@0.1.0|glob@10.5.0",
+        "kleiderspendenportal@0.1.0|test-exclude@7.0.2|minimatch@10.2.6"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|balanced-match@4.0.4"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|brace-expansion@5.1.6",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|test-exclude@7.0.2|balanced-match@4.0.4"
+      ]
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|test-exclude@7.0.2|minimatch@10.2.6",
+      "dependsOn": [
+        "kleiderspendenportal@0.1.0|test-exclude@7.0.2|brace-expansion@5.1.6"
+      ]
+    },
+    {
       "ref": "kleiderspendenportal@0.1.0|tinybench@2.9.0"
     },
     {
@@ -15548,7 +17264,7 @@
       "ref": "kleiderspendenportal@0.1.0|tinyglobby@0.2.15",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|fdir@6.5.0",
-        "kleiderspendenportal@0.1.0|picomatch@4.0.3"
+        "kleiderspendenportal@0.1.0|picomatch@4.0.7"
       ]
     },
     {
@@ -15558,7 +17274,7 @@
       "ref": "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|tinyspy@4.0.4"
+      "ref": "kleiderspendenportal@0.1.0|tinyspy@4.0.6"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|tldts-core@6.1.86"
@@ -15603,38 +17319,39 @@
         "kleiderspendenportal@0.1.0|debug@4.4.3",
         "kleiderspendenportal@0.1.0|es-module-lexer@1.7.0",
         "kleiderspendenportal@0.1.0|pathe@2.0.3",
-        "kleiderspendenportal@0.1.0|vite@7.3.1"
+        "kleiderspendenportal@0.1.0|vite@7.3.8"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|vite@7.3.1",
+      "ref": "kleiderspendenportal@0.1.0|vite@7.3.8",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|esbuild@0.27.3",
+        "kleiderspendenportal@0.1.0|esbuild@0.28.2",
         "kleiderspendenportal@0.1.0|fdir@6.5.0",
-        "kleiderspendenportal@0.1.0|picomatch@4.0.3",
-        "kleiderspendenportal@0.1.0|postcss@8.5.6",
+        "kleiderspendenportal@0.1.0|fsevents@2.3.3",
+        "kleiderspendenportal@0.1.0|picomatch@4.0.7",
+        "kleiderspendenportal@0.1.0|postcss@8.5.35",
         "kleiderspendenportal@0.1.0|rollup@4.59.0",
         "kleiderspendenportal@0.1.0|tinyglobby@0.2.15"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|vitest@3.2.4",
+      "ref": "kleiderspendenportal@0.1.0|vitest@3.2.7",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@types/chai@5.2.3",
-        "kleiderspendenportal@0.1.0|@vitest/expect@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/runner@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.4",
-        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.4",
+        "kleiderspendenportal@0.1.0|@vitest/expect@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/mocker@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/pretty-format@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/runner@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/snapshot@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/spy@3.2.7",
+        "kleiderspendenportal@0.1.0|@vitest/utils@3.2.7",
         "kleiderspendenportal@0.1.0|chai@5.3.3",
         "kleiderspendenportal@0.1.0|debug@4.4.3",
         "kleiderspendenportal@0.1.0|expect-type@1.3.0",
         "kleiderspendenportal@0.1.0|jsdom@26.1.0",
         "kleiderspendenportal@0.1.0|magic-string@0.30.21",
         "kleiderspendenportal@0.1.0|pathe@2.0.3",
-        "kleiderspendenportal@0.1.0|picomatch@4.0.3",
+        "kleiderspendenportal@0.1.0|picomatch@4.0.7",
         "kleiderspendenportal@0.1.0|std-env@3.10.0",
         "kleiderspendenportal@0.1.0|tinybench@2.9.0",
         "kleiderspendenportal@0.1.0|tinyexec@0.3.2",
@@ -15642,7 +17359,7 @@
         "kleiderspendenportal@0.1.0|tinypool@1.1.1",
         "kleiderspendenportal@0.1.0|tinyrainbow@2.0.0",
         "kleiderspendenportal@0.1.0|vite-node@3.2.4",
-        "kleiderspendenportal@0.1.0|vite@7.3.1",
+        "kleiderspendenportal@0.1.0|vite@7.3.8",
         "kleiderspendenportal@0.1.0|why-is-node-running@2.3.0"
       ]
     },
@@ -15658,24 +17375,24 @@
         "kleiderspendenportal@0.1.0|eslint@9.39.3",
         "kleiderspendenportal@0.1.0|espree@10.4.0",
         "kleiderspendenportal@0.1.0|esquery@1.7.0",
-        "kleiderspendenportal@0.1.0|semver@7.7.4"
+        "kleiderspendenportal@0.1.0|semver@7.8.6"
       ]
     },
     {
       "ref": "kleiderspendenportal@0.1.0|vue-router@4.6.4",
       "dependsOn": [
         "kleiderspendenportal@0.1.0|@vue/devtools-api@6.6.4",
-        "kleiderspendenportal@0.1.0|vue@3.5.29"
+        "kleiderspendenportal@0.1.0|vue@3.5.48"
       ]
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|vue@3.5.29",
+      "ref": "kleiderspendenportal@0.1.0|vue@3.5.48",
       "dependsOn": [
-        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.29",
-        "kleiderspendenportal@0.1.0|@vue/shared@3.5.29"
+        "kleiderspendenportal@0.1.0|@vue/compiler-dom@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/compiler-sfc@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/runtime-dom@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/server-renderer@3.5.48",
+        "kleiderspendenportal@0.1.0|@vue/shared@3.5.48"
       ]
     },
     {
@@ -15762,7 +17479,10 @@
       "ref": "kleiderspendenportal@0.1.0|wrap-ansi@8.1.0|ansi-styles@6.2.3"
     },
     {
-      "ref": "kleiderspendenportal@0.1.0|ws@8.19.0"
+      "ref": "kleiderspendenportal@0.1.0|wrappy@1.0.2"
+    },
+    {
+      "ref": "kleiderspendenportal@0.1.0|ws@8.23.4"
     },
     {
       "ref": "kleiderspendenportal@0.1.0|xml-name-validator@4.0.0"

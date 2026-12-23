@@ -267,8 +267,12 @@ describe('formLogic', () => {
     const result = validateRegistrationForm(form, { referencePostalCode })
 
     expect(result.isValid).toBe(false)
-    expect(result.errors['pickupAddress.postalCode']).toContain('genau 5 Ziffern')
-    expect(result.errors['pickupAddress.postalCode']).not.toContain('Einzugsgebiet')
+    expect(result.errors['pickupAddress.postalCode']).toContain(
+      'genau 5 Ziffern',
+    )
+    expect(result.errors['pickupAddress.postalCode']).not.toContain(
+      'Einzugsgebiet',
+    )
   })
 
   // TEST-ID: T-AUTO-28
@@ -366,5 +370,28 @@ describe('formLogic', () => {
     expect(typeof payload.time).toBe('string')
     expect(payload.date.length).toBeGreaterThan(0)
     expect(payload.time.length).toBeGreaterThan(0)
+  })
+
+  // REQ: FA-05, QA-06
+  it('keeps donation details locked for an unknown delivery method', () => {
+    const form = createBaseForm({ deliveryMethod: 'post' })
+
+    expect(canSelectDonationDetails(form, referencePostalCode)).toBe(false)
+  })
+
+  // REQ: FA-07, QA-06
+  it('reports every address field when the pickup address is missing entirely', () => {
+    const result = validateRegistrationForm(
+      createBaseForm({ deliveryMethod: 'pickup', pickupAddress: undefined }),
+      { referencePostalCode },
+    )
+
+    expect(result.isValid).toBe(false)
+    expect(Object.keys(result.errors)).toEqual([
+      'pickupAddress.street',
+      'pickupAddress.houseNumber',
+      'pickupAddress.postalCode',
+      'pickupAddress.city',
+    ])
   })
 })

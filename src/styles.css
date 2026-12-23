@@ -144,11 +144,6 @@ a {
   margin-bottom: 0;
 }
 
-.required-mark {
-  color: #b91c1c;
-  margin-left: 0.15rem;
-}
-
 .form-section-title {
   font-size: 1rem;
   font-weight: 700;
@@ -235,16 +230,6 @@ a {
   font-size: 1.15rem;
   line-height: 1;
   flex-shrink: 0;
-}
-
-.summary-list {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.summary-list li + li {
-  margin-top: 0.85rem;
 }
 
 .summary-pill {

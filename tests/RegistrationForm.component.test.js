@@ -42,6 +42,12 @@ async function fillPickupAddress(wrapper, values) {
   }
 }
 
+// Direkt vom Objekt abgeleitet, weil das globale Storage je nach Node-Version
+// nicht die Klasse von window.sessionStorage ist.
+function storagePrototype() {
+  return Object.getPrototypeOf(window.sessionStorage)
+}
+
 describe('RegistrationForm component flow', () => {
   beforeEach(() => {
     pushMock.mockReset()
@@ -83,8 +89,12 @@ describe('RegistrationForm component flow', () => {
 
     await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
 
-    expect(wrapper.find('#clothingType').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#crisisArea').classes()).toContain('is-pending-required')
+    expect(wrapper.find('#clothingType').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#crisisArea').classes()).toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-16
@@ -121,10 +131,18 @@ describe('RegistrationForm component flow', () => {
 
     await selectDeliveryMethod(wrapper, 'Abholung')
 
-    expect(wrapper.find('#pickupStreet').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupHouseNumber').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupPostalCode').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupCity').classes()).toContain('is-pending-required')
+    expect(wrapper.find('#pickupStreet').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupHouseNumber').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupPostalCode').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupCity').classes()).toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-07
@@ -146,7 +164,9 @@ describe('RegistrationForm component flow', () => {
     await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
     await wrapper.find('form').trigger('submit.prevent')
 
-    expect(wrapper.text()).toContain('Bitte wählen Sie eine Art der Kleidung aus.')
+    expect(wrapper.text()).toContain(
+      'Bitte wählen Sie eine Art der Kleidung aus.',
+    )
     expect(wrapper.text()).toContain('Bitte wählen Sie ein Krisengebiet aus.')
     expect(wrapper.find('#clothingType').classes()).toContain('is-invalid')
     expect(wrapper.find('#crisisArea').classes()).toContain('is-invalid')
@@ -156,8 +176,12 @@ describe('RegistrationForm component flow', () => {
 
     expect(wrapper.find('#clothingType').classes()).not.toContain('is-invalid')
     expect(wrapper.find('#crisisArea').classes()).not.toContain('is-invalid')
-    expect(wrapper.find('#clothingType').classes()).not.toContain('is-pending-required')
-    expect(wrapper.find('#crisisArea').classes()).not.toContain('is-pending-required')
+    expect(wrapper.find('#clothingType').classes()).not.toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#crisisArea').classes()).not.toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-29
@@ -180,7 +204,9 @@ describe('RegistrationForm component flow', () => {
 
     await wrapper.find('#pickupPostalCode').setValue('10999')
 
-    expect(wrapper.find('#pickupPostalCode').classes()).not.toContain('is-invalid')
+    expect(wrapper.find('#pickupPostalCode').classes()).not.toContain(
+      'is-invalid',
+    )
     expect(wrapper.find('#clothingType').exists()).toBe(true)
     expect(wrapper.find('#crisisArea').exists()).toBe(true)
   })
@@ -258,5 +284,113 @@ describe('RegistrationForm component flow', () => {
       city: 'Berlin',
     })
     expect(saved.location).toBe('Musterweg 12a, 10999 Berlin')
+  })
+
+  // REQ: FA-07, QA-02, QA-06
+  it('shows and clears an error for every empty pickup address field', async () => {
+    const wrapper = mount(RegistrationForm)
+    const fields = [
+      ['#pickupStreet', 'Bitte geben Sie eine Straße ein.', 'Musterweg'],
+      ['#pickupHouseNumber', 'Bitte geben Sie eine Hausnummer ein.', '12'],
+      ['#pickupPostalCode', 'Bitte geben Sie eine Postleitzahl ein.', '10999'],
+      ['#pickupCity', 'Bitte geben Sie einen Ort ein.', 'Berlin'],
+    ]
+
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    await wrapper.find('form').trigger('submit.prevent')
+
+    for (const [selector, message, value] of fields) {
+      const field = wrapper.get(selector)
+      expect(field.classes()).toContain('is-invalid')
+      expect(field.classes()).not.toContain('is-pending-required')
+      expect(wrapper.text()).toContain(message)
+
+      await field.setValue(value)
+
+      expect(field.classes()).not.toContain('is-invalid')
+      expect(wrapper.text()).not.toContain(message)
+    }
+    expect(pushMock).not.toHaveBeenCalled()
+  })
+
+  // REQ: FA-08, QA-02
+  it('judges the postal area only once two digits have been entered', async () => {
+    const wrapper = mount(RegistrationForm)
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    const postalCode = wrapper.get('#pickupPostalCode')
+
+    await postalCode.setValue('4')
+    expect(postalCode.classes()).not.toContain('is-invalid')
+
+    await postalCode.setValue('44')
+    expect(postalCode.classes()).toContain('is-invalid')
+
+    await postalCode.setValue('10')
+    expect(postalCode.classes()).not.toContain('is-invalid')
+  })
+
+  // REQ: QA-06
+  it('replaces the errors of the previous attempt on every submit', async () => {
+    const wrapper = mount(RegistrationForm)
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    await fillPickupAddress(wrapper, {
+      street: 'Musterweg',
+      houseNumber: '12',
+      postalCode: '109',
+      city: 'Berlin',
+    })
+
+    await wrapper.find('form').trigger('submit.prevent')
+    expect(wrapper.findAll('.invalid-feedback')).toHaveLength(1)
+    expect(wrapper.text()).toContain('genau 5 Ziffern')
+
+    await wrapper.find('#pickupPostalCode').setValue('44139')
+    await wrapper.find('form').trigger('submit.prevent')
+    expect(wrapper.findAll('.invalid-feedback')).toHaveLength(1)
+    expect(wrapper.text()).toContain('Abholung nicht möglich')
+    expect(wrapper.text()).not.toContain('genau 5 Ziffern')
+  })
+
+  // REQ: FA-09, QA-06
+  it('navigates to the confirmation even when the session storage is blocked', async () => {
+    const setItem = vi
+      .spyOn(storagePrototype(), 'setItem')
+      .mockImplementation(() => {
+        throw new DOMException('blocked', 'SecurityError')
+      })
+    const wrapper = mount(RegistrationForm)
+
+    await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
+    await wrapper.find('#clothingType').setValue('Winterjacken')
+    await wrapper.find('#crisisArea').setValue('Ukraine')
+    await wrapper.find('form').trigger('submit.prevent')
+    setItem.mockRestore()
+
+    expect(pushMock).toHaveBeenCalledWith({ name: 'confirmation' })
+  })
+
+  // REQ: QA-05, QA-06
+  it('links every error message with its field for screen readers', async () => {
+    const wrapper = mount(RegistrationForm)
+    await wrapper.find('form').trigger('submit.prevent')
+
+    const deliveryGroup = wrapper.get('[role="group"]')
+    expect(
+      wrapper.get(`#${deliveryGroup.attributes('aria-describedby')}`).text(),
+    ).toBe('Bitte wählen Sie einen Übergabeweg.')
+
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    expect(deliveryGroup.attributes('aria-describedby')).toBeUndefined()
+    await wrapper.find('form').trigger('submit.prevent')
+
+    const street = wrapper.get('#pickupStreet')
+    expect(street.attributes('aria-invalid')).toBe('true')
+    expect(
+      wrapper.get(`#${street.attributes('aria-describedby')}`).text(),
+    ).toBe('Bitte geben Sie eine Straße ein.')
+
+    await street.setValue('Musterweg')
+    expect(street.attributes('aria-invalid')).toBeUndefined()
+    expect(street.attributes('aria-describedby')).toBeUndefined()
   })
 })

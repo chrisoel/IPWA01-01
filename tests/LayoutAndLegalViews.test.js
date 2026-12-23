@@ -44,7 +44,9 @@ describe('layout and legal views', () => {
       },
     })
 
-    expect(wrapper.text()).toContain('Öffentliche Registrierung von Kleiderspenden')
+    expect(wrapper.text()).toContain(
+      'Öffentliche Registrierung von Kleiderspenden',
+    )
     expect(wrapper.text()).toContain('Dieses Produkt ist eine Fallstudie.')
 
     const links = wrapper.findAllComponents(RouterLinkStub)
@@ -79,4 +81,12 @@ describe('layout and legal views', () => {
     expect(wrapper.text()).toContain('Speicherdauer')
   })
 
+  // REQ: FA-03
+  it('falls back to the imprint for an unknown page key', () => {
+    const wrapper = mount(LegalView, {
+      props: { pageKey: 'gibt-es-nicht' },
+    })
+
+    expect(wrapper.get('h1').text()).toBe('Impressum')
+  })
 })

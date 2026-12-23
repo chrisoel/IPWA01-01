@@ -1,0 +1,40 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        # 22 wie im Dockerfile, 24 als neuere LTS-Version; Vite 7 braucht mindestens 20.19 oder 22.12.
+        node-version: ['22', '24']
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: ${{ matrix.node-version }}
+          cache: npm
+      - run: npm ci
+      - name: ESLint
+        run: npm run lint
+      - name: Prettier
+        run: npm run format:check
+      - name: Tests (Abdeckung muss 100 % sein)
+        run: npm run test:coverage
+      - name: Produktionsbuild
+        run: npm run build
+      - name: Abdeckung in die Zusammenfassung schreiben
+        if: ${{ !cancelled() && matrix.node-version == '24' && hashFiles('coverage/coverage.txt') != '' }}
+        run: |
+          {
+            echo "## Testabdeckung"
+            echo '```'
+            cat coverage/coverage.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

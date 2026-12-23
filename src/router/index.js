@@ -47,10 +47,9 @@ const router = createRouter({
 })
 
 router.afterEach((to) => {
-  const pageTitle = to.meta?.title
+  document.title = to.meta.title
     ? `${to.meta.title} | Kleiderspendenportal`
     : 'Kleiderspendenportal'
-  document.title = pageTitle
 })
 
 export default router

@@ -4,10 +4,6 @@ import { reactive } from 'vue'
 const STORAGE_KEY = 'kleiderspendenportal:last-registration'
 
 function loadRegistration() {
-  if (typeof window === 'undefined') {
-    return null
-  }
-
   try {
     const raw = window.sessionStorage.getItem(STORAGE_KEY)
     return raw ? JSON.parse(raw) : null
@@ -17,16 +13,16 @@ function loadRegistration() {
 }
 
 function persistRegistration(data) {
-  if (typeof window === 'undefined') {
-    return
-  }
-
-  if (!data) {
+  // Der Speicher kann gesperrt oder voll sein. Die Registrierung bleibt dann bis zum Neuladen im Arbeitsspeicher.
+  try {
+    // Zuerst entfernen, damit bei einem Fehler kein aelterer Stand zurueckbleibt.
     window.sessionStorage.removeItem(STORAGE_KEY)
-    return
+    if (data) {
+      window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(data))
+    }
+  } catch {
+    // Bewusst ohne Meldung: Die Bestaetigungsseite funktioniert auch ohne Speicher.
   }
-
-  window.sessionStorage.setItem(STORAGE_KEY, JSON.stringify(data))
 }
 
 const state = reactive({
