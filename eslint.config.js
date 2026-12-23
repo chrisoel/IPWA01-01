@@ -5,7 +5,13 @@ import prettierConfig from 'eslint-config-prettier'
 
 export default [
   {
-    ignores: ['dist/**', 'node_modules/**', 'docs/**/*.png', 'docs/**/*.pdf'],
+    ignores: [
+      'coverage/**',
+      'dist/**',
+      'node_modules/**',
+      'docs/**/*.png',
+      'docs/**/*.pdf',
+    ],
   },
   js.configs.recommended,
   ...pluginVue.configs['flat/recommended'],
