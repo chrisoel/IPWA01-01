@@ -78,6 +78,8 @@ describe('quality attribute coverage', () => {
     execSync('npm run build', {
       cwd: projectRoot,
       stdio: 'pipe',
+      // Vitest setzt NODE_ENV=test; Vite würde sonst die Entwicklungsfassung von Vue bauen.
+      env: { ...process.env, NODE_ENV: 'production' },
     })
 
     const assetsDir = path.join(projectRoot, 'dist/assets')
@@ -93,5 +95,5 @@ describe('quality attribute coverage', () => {
 
     expect(cssSize).toBeLessThan(300_000)
     expect(jsSize).toBeLessThan(250_000)
-  })
+  }, 60_000)
 })
