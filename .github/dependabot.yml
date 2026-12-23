@@ -1,0 +1,20 @@
+# Hält die npm-Pakete und die GitHub Actions aktuell.
+# Nach einer Änderung an package-lock.json die SBOM neu erzeugen (npm run sbom).
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      laufzeit:
+        dependency-type: production
+      entwicklung:
+        dependency-type: development
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ['*']
