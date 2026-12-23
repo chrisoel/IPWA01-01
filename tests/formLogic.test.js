@@ -371,4 +371,27 @@ describe('formLogic', () => {
     expect(payload.date.length).toBeGreaterThan(0)
     expect(payload.time.length).toBeGreaterThan(0)
   })
+
+  // REQ: FA-05, QA-06
+  it('keeps donation details locked for an unknown delivery method', () => {
+    const form = createBaseForm({ deliveryMethod: 'post' })
+
+    expect(canSelectDonationDetails(form, referencePostalCode)).toBe(false)
+  })
+
+  // REQ: FA-07, QA-06
+  it('reports every address field when the pickup address is missing entirely', () => {
+    const result = validateRegistrationForm(
+      createBaseForm({ deliveryMethod: 'pickup', pickupAddress: undefined }),
+      { referencePostalCode },
+    )
+
+    expect(result.isValid).toBe(false)
+    expect(Object.keys(result.errors)).toEqual([
+      'pickupAddress.street',
+      'pickupAddress.houseNumber',
+      'pickupAddress.postalCode',
+      'pickupAddress.city',
+    ])
+  })
 })

@@ -80,4 +80,13 @@ describe('layout and legal views', () => {
     expect(wrapper.text()).toContain('Session Storage')
     expect(wrapper.text()).toContain('Speicherdauer')
   })
+
+  // REQ: FA-03
+  it('falls back to the imprint for an unknown page key', () => {
+    const wrapper = mount(LegalView, {
+      props: { pageKey: 'gibt-es-nicht' },
+    })
+
+    expect(wrapper.get('h1').text()).toBe('Impressum')
+  })
 })

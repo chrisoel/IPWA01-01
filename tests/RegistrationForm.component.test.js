@@ -279,4 +279,69 @@ describe('RegistrationForm component flow', () => {
     })
     expect(saved.location).toBe('Musterweg 12a, 10999 Berlin')
   })
+
+  // REQ: FA-07, QA-02, QA-06
+  it('shows and clears an error for every empty pickup address field', async () => {
+    const wrapper = mount(RegistrationForm)
+    const fields = [
+      ['#pickupStreet', 'Bitte geben Sie eine Straße ein.', 'Musterweg'],
+      ['#pickupHouseNumber', 'Bitte geben Sie eine Hausnummer ein.', '12'],
+      ['#pickupPostalCode', 'Bitte geben Sie eine Postleitzahl ein.', '10999'],
+      ['#pickupCity', 'Bitte geben Sie einen Ort ein.', 'Berlin'],
+    ]
+
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    await wrapper.find('form').trigger('submit.prevent')
+
+    for (const [selector, message, value] of fields) {
+      const field = wrapper.get(selector)
+      expect(field.classes()).toContain('is-invalid')
+      expect(field.classes()).not.toContain('is-pending-required')
+      expect(wrapper.text()).toContain(message)
+
+      await field.setValue(value)
+
+      expect(field.classes()).not.toContain('is-invalid')
+      expect(wrapper.text()).not.toContain(message)
+    }
+    expect(pushMock).not.toHaveBeenCalled()
+  })
+
+  // REQ: FA-08, QA-02
+  it('judges the postal area only once two digits have been entered', async () => {
+    const wrapper = mount(RegistrationForm)
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    const postalCode = wrapper.get('#pickupPostalCode')
+
+    await postalCode.setValue('4')
+    expect(postalCode.classes()).not.toContain('is-invalid')
+
+    await postalCode.setValue('44')
+    expect(postalCode.classes()).toContain('is-invalid')
+
+    await postalCode.setValue('10')
+    expect(postalCode.classes()).not.toContain('is-invalid')
+  })
+
+  // REQ: QA-06
+  it('replaces the errors of the previous attempt on every submit', async () => {
+    const wrapper = mount(RegistrationForm)
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    await fillPickupAddress(wrapper, {
+      street: 'Musterweg',
+      houseNumber: '12',
+      postalCode: '109',
+      city: 'Berlin',
+    })
+
+    await wrapper.find('form').trigger('submit.prevent')
+    expect(wrapper.findAll('.invalid-feedback')).toHaveLength(1)
+    expect(wrapper.text()).toContain('genau 5 Ziffern')
+
+    await wrapper.find('#pickupPostalCode').setValue('44139')
+    await wrapper.find('form').trigger('submit.prevent')
+    expect(wrapper.findAll('.invalid-feedback')).toHaveLength(1)
+    expect(wrapper.text()).toContain('Abholung nicht möglich')
+    expect(wrapper.text()).not.toContain('genau 5 Ziffern')
+  })
 })
