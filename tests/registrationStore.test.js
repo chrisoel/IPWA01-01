@@ -78,4 +78,41 @@ describe('registrationStore', () => {
 
     expect(state.lastRegistration).toBeNull()
   })
+
+  // REQ: FA-09, QA-06
+  it('keeps the registration for the current page when storing fails', async () => {
+    const { state, saveRegistration } = await loadStore()
+    vi.spyOn(storagePrototype(), 'setItem').mockImplementation(() => {
+      throw new DOMException('full', 'QuotaExceededError')
+    })
+
+    expect(() => saveRegistration({ clothingType: 'Schuhe' })).not.toThrow()
+    expect(state.lastRegistration).toEqual({ clothingType: 'Schuhe' })
+  })
+
+  // REQ: FA-09, QA-07
+  it('does not bring back an older registration when storing fails', async () => {
+    const { saveRegistration } = await loadStore()
+    saveRegistration({ clothingType: 'Schuhe' })
+    vi.spyOn(storagePrototype(), 'setItem').mockImplementation(() => {
+      throw new DOMException('full', 'QuotaExceededError')
+    })
+
+    saveRegistration({ clothingType: 'Winterjacken' })
+    const { state } = await loadStore()
+
+    expect(state.lastRegistration).toBeNull()
+  })
+
+  // REQ: QA-06
+  it('clears the registration in memory when the session storage is blocked', async () => {
+    const { state, saveRegistration, clearRegistration } = await loadStore()
+    saveRegistration({ clothingType: 'Schuhe' })
+    vi.spyOn(storagePrototype(), 'removeItem').mockImplementation(() => {
+      throw new DOMException('blocked', 'SecurityError')
+    })
+
+    expect(() => clearRegistration()).not.toThrow()
+    expect(state.lastRegistration).toBeNull()
+  })
 })

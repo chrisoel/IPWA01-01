@@ -42,6 +42,12 @@ async function fillPickupAddress(wrapper, values) {
   }
 }
 
+// Direkt vom Objekt abgeleitet, weil das globale Storage je nach Node-Version
+// nicht die Klasse von window.sessionStorage ist.
+function storagePrototype() {
+  return Object.getPrototypeOf(window.sessionStorage)
+}
+
 describe('RegistrationForm component flow', () => {
   beforeEach(() => {
     pushMock.mockReset()
@@ -343,5 +349,23 @@ describe('RegistrationForm component flow', () => {
     expect(wrapper.findAll('.invalid-feedback')).toHaveLength(1)
     expect(wrapper.text()).toContain('Abholung nicht möglich')
     expect(wrapper.text()).not.toContain('genau 5 Ziffern')
+  })
+
+  // REQ: FA-09, QA-06
+  it('navigates to the confirmation even when the session storage is blocked', async () => {
+    const setItem = vi
+      .spyOn(storagePrototype(), 'setItem')
+      .mockImplementation(() => {
+        throw new DOMException('blocked', 'SecurityError')
+      })
+    const wrapper = mount(RegistrationForm)
+
+    await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
+    await wrapper.find('#clothingType').setValue('Winterjacken')
+    await wrapper.find('#crisisArea').setValue('Ukraine')
+    await wrapper.find('form').trigger('submit.prevent')
+    setItem.mockRestore()
+
+    expect(pushMock).toHaveBeenCalledWith({ name: 'confirmation' })
   })
 })
