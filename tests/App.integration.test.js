@@ -136,6 +136,9 @@ describe('App with router', () => {
 
     expect(router.currentRoute.value.name).toBe('registration')
     expect(useRegistrationStore().state.lastRegistration).toBeNull()
-    expect(window.sessionStorage).toHaveLength(0)
+    // Der Router legt dort selbst seine Scrollposition ab, deshalb nur den eigenen Eintrag pruefen.
+    expect(
+      window.sessionStorage.getItem('kleiderspendenportal:last-registration'),
+    ).toBeNull()
   })
 })
