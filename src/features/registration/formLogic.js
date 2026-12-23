@@ -1,5 +1,12 @@
 // REQ: FA-05 bis FA-08 und FA-10 in zentraler Formularlogik; QA-02/QA-06 durch klare Regeln und Fehlertexte; QA-07 durch konsistenten Payload; QA-10 durch gekapselte Fachlogik
-export const POSTAL_CODE_REGEX = /^\d{5}$/
+const POSTAL_CODE_REGEX = /^\d{5}$/
+
+export const PICKUP_ADDRESS_FIELDS = [
+  'street',
+  'houseNumber',
+  'postalCode',
+  'city',
+]
 
 export function normalizeInput(value) {
   // REQ: QA-06 robuste Vorverarbeitung von Eingaben; QA-10 wiederverwendbare Hilfsfunktion
@@ -18,47 +25,29 @@ export function isPostalCodeFormatValid(postalCode) {
 
 export function isPickupPostalInArea(postalCode, referencePostalCode) {
   // REQ: FA-08 Einzugsgebiet ueber PLZ-Praefix pruefen; QA-06 konsistente Ablehnungslogik
-  const normalizedPostalCode = normalizeInput(postalCode)
-  if (!isPostalCodeFormatValid(normalizedPostalCode)) {
-    return false
-  }
-
   return (
-    getPostalPrefix(normalizedPostalCode) ===
-    getPostalPrefix(referencePostalCode)
+    isPostalCodeFormatValid(postalCode) &&
+    getPostalPrefix(postalCode) === getPostalPrefix(referencePostalCode)
   )
 }
 
 export function isPickupAddressComplete(pickupAddress) {
   // REQ: FA-07 Vollstaendigkeit der Abholadresse; QA-06 Pflichtfeldpruefung fuer Abholungen
-  if (!pickupAddress) {
-    return false
-  }
-
-  return ['street', 'houseNumber', 'postalCode', 'city'].every((key) =>
-    Boolean(normalizeInput(pickupAddress[key])),
+  return PICKUP_ADDRESS_FIELDS.every((field) =>
+    Boolean(normalizeInput(pickupAddress?.[field])),
   )
 }
 
 export function canSelectDonationDetails(form, referencePostalCode) {
   // REQ: FA-06 Spendenangaben fuer Geschaeftsstelle sofort; FA-07 Spendenangaben bei Abholung erst nach Adressfreigabe; QA-10 gekapselte Zustandslogik
-  const deliveryMethod = form?.deliveryMethod
-
-  if (!deliveryMethod) {
-    return false
-  }
-
-  if (deliveryMethod === 'office') {
+  if (form?.deliveryMethod === 'office') {
     return true
   }
 
-  if (deliveryMethod !== 'pickup') {
-    return false
-  }
-
   return (
+    form?.deliveryMethod === 'pickup' &&
     isPickupAddressComplete(form.pickupAddress) &&
-    isPickupPostalInArea(form.pickupAddress?.postalCode, referencePostalCode)
+    isPickupPostalInArea(form.pickupAddress.postalCode, referencePostalCode)
   )
 }
 

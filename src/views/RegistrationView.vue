@@ -18,6 +18,7 @@ import { OFFICE_LOCATION_LABEL } from '../constants/registration'
 
         <div
           class="d-flex flex-wrap align-items-center gap-2 mt-4"
+          role="group"
           aria-label="Ablauf"
         >
           <span class="summary-pill">🧭 Übergabeweg</span>

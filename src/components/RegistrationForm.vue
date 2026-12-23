@@ -14,6 +14,8 @@ import {
   buildRegistrationPayload,
   canSelectDonationDetails as canSelectDonationDetailsByForm,
   getPostalPrefix,
+  normalizeInput,
+  PICKUP_ADDRESS_FIELDS,
   validateRegistrationForm,
 } from '../features/registration/formLogic'
 import { useRegistrationStore } from '../stores/registrationStore'
@@ -38,56 +40,47 @@ const errors = reactive({})
 const isPickup = computed(() => form.deliveryMethod === 'pickup')
 const hasDeliveryMethod = computed(() => Boolean(form.deliveryMethod))
 const referencePostalPrefix = getPostalPrefix(REFERENCE_POSTAL_CODE)
-const hasPickupPostalValue = computed(() =>
-  Boolean(form.pickupAddress.postalCode?.trim()),
-)
+// Schon ab der zweiten Ziffer pruefen, nicht erst bei vollstaendiger PLZ.
 const isPickupPostalAreaMismatch = computed(() => {
-  if (!isPickup.value || !hasPickupPostalValue.value) {
-    return false
-  }
+  const postalCode = normalizeInput(form.pickupAddress.postalCode)
 
-  const postalCode = form.pickupAddress.postalCode.trim()
-  if (!/^\d{2}/.test(postalCode)) {
-    return false
-  }
-
-  return getPostalPrefix(postalCode) !== referencePostalPrefix
+  return (
+    isPickup.value &&
+    /^\d{2}/.test(postalCode) &&
+    getPostalPrefix(postalCode) !== referencePostalPrefix
+  )
 })
 const canSelectDonationDetails = computed(() =>
   canSelectDonationDetailsByForm(form, REFERENCE_POSTAL_CODE),
 )
 
-function setError(key, message) {
-  errors[key] = message
-}
-
 function clearError(key) {
   delete errors[key]
 }
 
-function clearAllErrors() {
-  for (const key of Object.keys(errors)) {
-    delete errors[key]
+function resetPickupAddress() {
+  for (const field of PICKUP_ADDRESS_FIELDS) {
+    form.pickupAddress[field] = ''
+    clearError(`pickupAddress.${field}`)
   }
 }
 
-function clearPickupErrors() {
-  clearError('pickupAddress.street')
-  clearError('pickupAddress.houseNumber')
-  clearError('pickupAddress.postalCode')
-  clearError('pickupAddress.city')
-}
-
-function resetPickupAddress() {
-  form.pickupAddress.street = ''
-  form.pickupAddress.houseNumber = ''
-  form.pickupAddress.postalCode = ''
-  form.pickupAddress.city = ''
-}
-
-function selectDeliveryMethod(method) {
-  form.deliveryMethod = method
-  clearError('deliveryMethod')
+// Gemeinsame Attribute der Pflichtfelder: farbliche Markierung und dieselbe Information fuer Screenreader.
+function requiredFieldAttributes(
+  id,
+  errorKey,
+  value,
+  isInvalid = Boolean(errors[errorKey]),
+) {
+  return {
+    class: {
+      'is-invalid': isInvalid,
+      'is-pending-required': !isInvalid && !value,
+    },
+    'aria-required': 'true',
+    'aria-invalid': isInvalid ? 'true' : undefined,
+    'aria-describedby': errors[errorKey] ? `${id}-error` : undefined,
+  }
 }
 
 watch(
@@ -97,20 +90,17 @@ watch(
 
     if (method !== 'pickup') {
       resetPickupAddress()
-      clearPickupErrors()
     }
   },
 )
 
 function validateForm() {
   // REQ: FA-08 Pruefung von PLZ-Format und Einzugsgebiet; QA-06 zentrale clientseitige Fehlerermittlung
-  clearAllErrors()
+  Object.keys(errors).forEach(clearError)
   const result = validateRegistrationForm(form, {
     referencePostalCode: REFERENCE_POSTAL_CODE,
   })
-  for (const [key, message] of Object.entries(result.errors)) {
-    setError(key, message)
-  }
+  Object.assign(errors, result.errors)
   return result.isValid
 }
 
@@ -128,8 +118,7 @@ function handleSubmit() {
     return
   }
 
-  const payload = buildPayload()
-  saveRegistration(payload)
+  saveRegistration(buildPayload())
   router.push({ name: 'confirmation' })
 }
 </script>
@@ -161,6 +150,9 @@ function handleSubmit() {
           class="d-grid gap-2"
           role="group"
           aria-label="Auswahl des Übergabewegs"
+          :aria-describedby="
+            errors.deliveryMethod ? 'deliveryMethod-error' : undefined
+          "
         >
           <button
             v-for="option in DELIVERY_METHOD_OPTIONS"
@@ -169,12 +161,10 @@ function handleSubmit() {
             class="delivery-method-card"
             :class="{
               'is-selected': form.deliveryMethod === option.value,
-              'is-invalid': errors.deliveryMethod && form.deliveryMethod === '',
+              'is-invalid': errors.deliveryMethod,
             }"
-            :aria-pressed="
-              form.deliveryMethod === option.value ? 'true' : 'false'
-            "
-            @click="selectDeliveryMethod(option.value)"
+            :aria-pressed="form.deliveryMethod === option.value"
+            @click="form.deliveryMethod = option.value"
           >
             <span class="delivery-option-emoji" aria-hidden="true">{{
               option.emoji
@@ -186,7 +176,11 @@ function handleSubmit() {
           </button>
         </div>
 
-        <div v-if="errors.deliveryMethod" class="invalid-feedback d-block mt-2">
+        <div
+          v-if="errors.deliveryMethod"
+          id="deliveryMethod-error"
+          class="invalid-feedback d-block mt-2"
+        >
           {{ errors.deliveryMethod }}
         </div>
       </fieldset>
@@ -232,14 +226,20 @@ function handleSubmit() {
               v-model.trim="form.pickupAddress.street"
               type="text"
               class="form-control"
-              :class="{
-                'is-invalid': errors['pickupAddress.street'],
-                'is-pending-required':
-                  !errors['pickupAddress.street'] && !form.pickupAddress.street,
-              }"
+              v-bind="
+                requiredFieldAttributes(
+                  'pickupStreet',
+                  'pickupAddress.street',
+                  form.pickupAddress.street,
+                )
+              "
               @input="clearError('pickupAddress.street')"
             />
-            <div v-if="errors['pickupAddress.street']" class="invalid-feedback">
+            <div
+              v-if="errors['pickupAddress.street']"
+              id="pickupStreet-error"
+              class="invalid-feedback"
+            >
               {{ errors['pickupAddress.street'] }}
             </div>
           </div>
@@ -253,16 +253,18 @@ function handleSubmit() {
               v-model.trim="form.pickupAddress.houseNumber"
               type="text"
               class="form-control"
-              :class="{
-                'is-invalid': errors['pickupAddress.houseNumber'],
-                'is-pending-required':
-                  !errors['pickupAddress.houseNumber'] &&
-                  !form.pickupAddress.houseNumber,
-              }"
+              v-bind="
+                requiredFieldAttributes(
+                  'pickupHouseNumber',
+                  'pickupAddress.houseNumber',
+                  form.pickupAddress.houseNumber,
+                )
+              "
               @input="clearError('pickupAddress.houseNumber')"
             />
             <div
               v-if="errors['pickupAddress.houseNumber']"
+              id="pickupHouseNumber-error"
               class="invalid-feedback"
             >
               {{ errors['pickupAddress.houseNumber'] }}
@@ -281,19 +283,20 @@ function handleSubmit() {
               autocomplete="postal-code"
               maxlength="5"
               class="form-control"
-              :class="{
-                'is-invalid':
-                  errors['pickupAddress.postalCode'] ||
-                  isPickupPostalAreaMismatch,
-                'is-pending-required':
-                  !errors['pickupAddress.postalCode'] &&
-                  !isPickupPostalAreaMismatch &&
-                  !form.pickupAddress.postalCode,
-              }"
+              v-bind="
+                requiredFieldAttributes(
+                  'pickupPostalCode',
+                  'pickupAddress.postalCode',
+                  form.pickupAddress.postalCode,
+                  Boolean(errors['pickupAddress.postalCode']) ||
+                    isPickupPostalAreaMismatch,
+                )
+              "
               @input="clearError('pickupAddress.postalCode')"
             />
             <div
               v-if="errors['pickupAddress.postalCode']"
+              id="pickupPostalCode-error"
               class="invalid-feedback"
             >
               {{ errors['pickupAddress.postalCode'] }}
@@ -308,14 +311,20 @@ function handleSubmit() {
               type="text"
               autocomplete="address-level2"
               class="form-control"
-              :class="{
-                'is-invalid': errors['pickupAddress.city'],
-                'is-pending-required':
-                  !errors['pickupAddress.city'] && !form.pickupAddress.city,
-              }"
+              v-bind="
+                requiredFieldAttributes(
+                  'pickupCity',
+                  'pickupAddress.city',
+                  form.pickupAddress.city,
+                )
+              "
               @input="clearError('pickupAddress.city')"
             />
-            <div v-if="errors['pickupAddress.city']" class="invalid-feedback">
+            <div
+              v-if="errors['pickupAddress.city']"
+              id="pickupCity-error"
+              class="invalid-feedback"
+            >
               {{ errors['pickupAddress.city'] }}
             </div>
           </div>
@@ -347,10 +356,13 @@ function handleSubmit() {
             id="clothingType"
             v-model="form.clothingType"
             class="form-select"
-            :class="{
-              'is-invalid': errors.clothingType,
-              'is-pending-required': !errors.clothingType && !form.clothingType,
-            }"
+            v-bind="
+              requiredFieldAttributes(
+                'clothingType',
+                'clothingType',
+                form.clothingType,
+              )
+            "
             @change="clearError('clothingType')"
           >
             <option value="" disabled>Bitte auswählen</option>
@@ -358,7 +370,11 @@ function handleSubmit() {
               {{ item }}
             </option>
           </select>
-          <div v-if="errors.clothingType" class="invalid-feedback">
+          <div
+            v-if="errors.clothingType"
+            id="clothingType-error"
+            class="invalid-feedback"
+          >
             {{ errors.clothingType }}
           </div>
         </div>
@@ -371,10 +387,13 @@ function handleSubmit() {
             id="crisisArea"
             v-model="form.crisisArea"
             class="form-select"
-            :class="{
-              'is-invalid': errors.crisisArea,
-              'is-pending-required': !errors.crisisArea && !form.crisisArea,
-            }"
+            v-bind="
+              requiredFieldAttributes(
+                'crisisArea',
+                'crisisArea',
+                form.crisisArea,
+              )
+            "
             @change="clearError('crisisArea')"
           >
             <option value="" disabled>Bitte auswählen</option>
@@ -382,7 +401,11 @@ function handleSubmit() {
               {{ item }}
             </option>
           </select>
-          <div v-if="errors.crisisArea" class="invalid-feedback">
+          <div
+            v-if="errors.crisisArea"
+            id="crisisArea-error"
+            class="invalid-feedback"
+          >
             {{ errors.crisisArea }}
           </div>
         </div>

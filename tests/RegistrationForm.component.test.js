@@ -368,4 +368,29 @@ describe('RegistrationForm component flow', () => {
 
     expect(pushMock).toHaveBeenCalledWith({ name: 'confirmation' })
   })
+
+  // REQ: QA-05, QA-06
+  it('links every error message with its field for screen readers', async () => {
+    const wrapper = mount(RegistrationForm)
+    await wrapper.find('form').trigger('submit.prevent')
+
+    const deliveryGroup = wrapper.get('[role="group"]')
+    expect(
+      wrapper.get(`#${deliveryGroup.attributes('aria-describedby')}`).text(),
+    ).toBe('Bitte wählen Sie einen Übergabeweg.')
+
+    await selectDeliveryMethod(wrapper, 'Abholung')
+    expect(deliveryGroup.attributes('aria-describedby')).toBeUndefined()
+    await wrapper.find('form').trigger('submit.prevent')
+
+    const street = wrapper.get('#pickupStreet')
+    expect(street.attributes('aria-invalid')).toBe('true')
+    expect(
+      wrapper.get(`#${street.attributes('aria-describedby')}`).text(),
+    ).toBe('Bitte geben Sie eine Straße ein.')
+
+    await street.setValue('Musterweg')
+    expect(street.attributes('aria-invalid')).toBeUndefined()
+    expect(street.attributes('aria-describedby')).toBeUndefined()
+  })
 })
