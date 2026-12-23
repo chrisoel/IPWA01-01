@@ -283,7 +283,8 @@ function handleSubmit() {
               class="form-control"
               :class="{
                 'is-invalid':
-                  errors['pickupAddress.postalCode'] || isPickupPostalAreaMismatch,
+                  errors['pickupAddress.postalCode'] ||
+                  isPickupPostalAreaMismatch,
                 'is-pending-required':
                   !errors['pickupAddress.postalCode'] &&
                   !isPickupPostalAreaMismatch &&
@@ -329,7 +330,9 @@ function handleSubmit() {
       >
         Bitte geben Sie zuerst die Abholadresse vollständig ein. Kleidungstyp
         und Krisengebiet werden freigeschaltet, sobald die PLZ gültig ist und
-        <span :class="{ 'text-danger fw-semibold': isPickupPostalAreaMismatch }">
+        <span
+          :class="{ 'text-danger fw-semibold': isPickupPostalAreaMismatch }"
+        >
           die ersten zwei Ziffern mit der Geschäftsstelle übereinstimmen.
         </span>
       </div>

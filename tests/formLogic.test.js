@@ -267,8 +267,12 @@ describe('formLogic', () => {
     const result = validateRegistrationForm(form, { referencePostalCode })
 
     expect(result.isValid).toBe(false)
-    expect(result.errors['pickupAddress.postalCode']).toContain('genau 5 Ziffern')
-    expect(result.errors['pickupAddress.postalCode']).not.toContain('Einzugsgebiet')
+    expect(result.errors['pickupAddress.postalCode']).toContain(
+      'genau 5 Ziffern',
+    )
+    expect(result.errors['pickupAddress.postalCode']).not.toContain(
+      'Einzugsgebiet',
+    )
   })
 
   // TEST-ID: T-AUTO-28

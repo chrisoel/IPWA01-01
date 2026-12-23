@@ -44,7 +44,9 @@ describe('layout and legal views', () => {
       },
     })
 
-    expect(wrapper.text()).toContain('Öffentliche Registrierung von Kleiderspenden')
+    expect(wrapper.text()).toContain(
+      'Öffentliche Registrierung von Kleiderspenden',
+    )
     expect(wrapper.text()).toContain('Dieses Produkt ist eine Fallstudie.')
 
     const links = wrapper.findAllComponents(RouterLinkStub)
@@ -78,5 +80,4 @@ describe('layout and legal views', () => {
     expect(wrapper.text()).toContain('Session Storage')
     expect(wrapper.text()).toContain('Speicherdauer')
   })
-
 })

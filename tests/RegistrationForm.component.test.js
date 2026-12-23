@@ -83,8 +83,12 @@ describe('RegistrationForm component flow', () => {
 
     await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
 
-    expect(wrapper.find('#clothingType').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#crisisArea').classes()).toContain('is-pending-required')
+    expect(wrapper.find('#clothingType').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#crisisArea').classes()).toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-16
@@ -121,10 +125,18 @@ describe('RegistrationForm component flow', () => {
 
     await selectDeliveryMethod(wrapper, 'Abholung')
 
-    expect(wrapper.find('#pickupStreet').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupHouseNumber').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupPostalCode').classes()).toContain('is-pending-required')
-    expect(wrapper.find('#pickupCity').classes()).toContain('is-pending-required')
+    expect(wrapper.find('#pickupStreet').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupHouseNumber').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupPostalCode').classes()).toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#pickupCity').classes()).toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-07
@@ -146,7 +158,9 @@ describe('RegistrationForm component flow', () => {
     await selectDeliveryMethod(wrapper, 'Geschäftsstelle')
     await wrapper.find('form').trigger('submit.prevent')
 
-    expect(wrapper.text()).toContain('Bitte wählen Sie eine Art der Kleidung aus.')
+    expect(wrapper.text()).toContain(
+      'Bitte wählen Sie eine Art der Kleidung aus.',
+    )
     expect(wrapper.text()).toContain('Bitte wählen Sie ein Krisengebiet aus.')
     expect(wrapper.find('#clothingType').classes()).toContain('is-invalid')
     expect(wrapper.find('#crisisArea').classes()).toContain('is-invalid')
@@ -156,8 +170,12 @@ describe('RegistrationForm component flow', () => {
 
     expect(wrapper.find('#clothingType').classes()).not.toContain('is-invalid')
     expect(wrapper.find('#crisisArea').classes()).not.toContain('is-invalid')
-    expect(wrapper.find('#clothingType').classes()).not.toContain('is-pending-required')
-    expect(wrapper.find('#crisisArea').classes()).not.toContain('is-pending-required')
+    expect(wrapper.find('#clothingType').classes()).not.toContain(
+      'is-pending-required',
+    )
+    expect(wrapper.find('#crisisArea').classes()).not.toContain(
+      'is-pending-required',
+    )
   })
 
   // TEST-ID: T-AUTO-29
@@ -180,7 +198,9 @@ describe('RegistrationForm component flow', () => {
 
     await wrapper.find('#pickupPostalCode').setValue('10999')
 
-    expect(wrapper.find('#pickupPostalCode').classes()).not.toContain('is-invalid')
+    expect(wrapper.find('#pickupPostalCode').classes()).not.toContain(
+      'is-invalid',
+    )
     expect(wrapper.find('#clothingType').exists()).toBe(true)
     expect(wrapper.find('#crisisArea').exists()).toBe(true)
   })

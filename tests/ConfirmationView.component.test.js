@@ -58,7 +58,9 @@ describe('ConfirmationView', () => {
     expect(wrapper.text()).toContain('Ukraine')
     expect(wrapper.text()).toContain('26.02.2026')
     expect(wrapper.text()).toContain('11:00')
-    expect(wrapper.text()).toContain('Geschäftsstelle, Musterstraße 1, 10115 Berlin')
+    expect(wrapper.text()).toContain(
+      'Geschäftsstelle, Musterstraße 1, 10115 Berlin',
+    )
   })
 
   // TEST-ID: T-AUTO-31
@@ -90,5 +92,4 @@ describe('ConfirmationView', () => {
     expect(wrapper.text()).toContain('Musterweg 12a')
     expect(wrapper.text()).toContain('10999 Berlin')
   })
-
 })

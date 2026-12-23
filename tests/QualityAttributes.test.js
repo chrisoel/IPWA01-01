@@ -19,7 +19,9 @@ describe('quality attribute coverage', () => {
       'utf8',
     )
 
-    expect(registrationViewSource).toContain('class="row g-4 align-items-start"')
+    expect(registrationViewSource).toContain(
+      'class="row g-4 align-items-start"',
+    )
     expect(registrationViewSource).toContain('class="col-12 col-xl-7"')
     expect(registrationViewSource).toContain('class="col-12 col-xl-5"')
     expect(stylesSource).toContain('font-size: clamp(')
@@ -54,12 +56,17 @@ describe('quality attribute coverage', () => {
       path.join(projectRoot, 'vite.config.js'),
       'utf8',
     )
-    const mainSource = readFileSync(path.join(projectRoot, 'src/main.js'), 'utf8')
+    const mainSource = readFileSync(
+      path.join(projectRoot, 'src/main.js'),
+      'utf8',
+    )
 
     expect(viteConfigSource).toContain("import vue from '@vitejs/plugin-vue'")
     expect(viteConfigSource).toContain('plugins: [vue()]')
     expect(mainSource).toContain("import { createApp } from 'vue'")
-    expect(mainSource).toContain("import 'bootstrap/dist/css/bootstrap.min.css'")
+    expect(mainSource).toContain(
+      "import 'bootstrap/dist/css/bootstrap.min.css'",
+    )
     expect(mainSource).toContain(
       "import 'bootstrap/dist/js/bootstrap.bundle.min.js'",
     )
