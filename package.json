@@ -18,9 +18,9 @@
     "sbom": "npx --yes @cyclonedx/cyclonedx-npm@7.0.1 --spec-version 1.7 --output-reproducible --output-format JSON --output-file sbom.cdx.json"
   },
   "dependencies": {
-    "bootstrap": "^5.3.8",
+    "bootstrap": "^5.3.9",
     "vue": "^3.5.13",
-    "vue-router": "^4.5.1"
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@eslint/js": "^9.35.0",
